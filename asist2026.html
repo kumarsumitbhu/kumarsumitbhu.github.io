@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASIS&amp;T 2026 Bangkok — Kumar Sumit</title>
+<meta name="description" content="Kumar Sumit at the ASIS&amp;T 2026 Annual Meeting, Bangkok: Ignite talk at the METSTI Symposium, Doctoral Colloquium, poster #29, video and photos.">
+<script>document.documentElement.className='js';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&amp;family=Schibsted+Grotesk:wght@500;600;700&amp;family=DM+Mono:wght@400;500&amp;family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  /* ---- site palette: warm white / graphite / muted indigo ---- */
+  --page:#F7F5F0;
+  --panel:#FBFAF7;
+  --ink:#22252A;
+  --soft:#5B5F66;
+  --faint:#8A8D92;
+  --indigo:#48538C;
+  --indigo-soft:#7B84B3;
+  --hair:#E1DED4;
+  --line:#BFBCB2;
+  --maxw:1160px;
+  --serif:'Newsreader',Georgia,'Times New Roman',serif;
+  --sans:'Schibsted Grotesk','Helvetica Neue',Arial,sans-serif;
+  --mono:'DM Mono',ui-monospace,Menlo,Consolas,monospace;
+
+  /* ---- catalogue zone only: the one place cream + red + typewriter lives ---- */
+  --cat-page:#F3F0E7;
+  --cat-card:#FCF8EA;
+  --cat-tray:#EAE4D3;
+  --cat-tray-edge:#D9D3C3;
+  --cat-red:#B3372B;
+  --cat-rule-blue:#BBCBE0;
+  --cat-hair:#D9D3C3;
+  --type:'Courier Prime','Courier New',Courier,monospace;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+[id]{scroll-margin-top:80px;}
+body{margin:0; background:var(--page); color:var(--ink); font-family:var(--serif); font-size:18px; line-height:1.6; -webkit-font-smoothing:antialiased;}
+h1,h2,h3{margin:0; font-weight:600; line-height:1.15; font-family:var(--serif);}
+a{color:var(--ink); text-decoration:underline; text-decoration-color:var(--indigo-soft); text-decoration-thickness:1px; text-underline-offset:.2em;}
+a:hover{text-decoration-thickness:2px;}
+:focus-visible{outline:2px solid var(--indigo); outline-offset:3px;}
+img{max-width:100%; display:block;}
+p{margin:0 0 16px; max-width:64ch; color:var(--soft);}
+.wrap{max-width:var(--maxw); margin:0 auto; padding:0 32px;}
+.skip{position:absolute; left:-9999px; top:8px; z-index:100; background:var(--ink); color:#fff; padding:10px 14px; font-family:var(--mono); font-size:13px;}
+.skip:focus{left:8px;}
+.sr-only{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap;}
+button{font:inherit;}
+
+/* ---------- Nav ---------- */
+nav{position:sticky; top:0; z-index:50; background:var(--page); border-bottom:1px solid var(--hair);}
+.nav-inner{max-width:var(--maxw); margin:0 auto; padding:0 32px; display:flex; align-items:center; justify-content:space-between; height:62px;}
+.nav-name{font-family:var(--sans); font-weight:700; font-size:16px; letter-spacing:.03em; text-decoration:none;}
+.tabs{display:flex; align-items:center; gap:26px; list-style:none; margin:0; padding:0;}
+.tabs a{font-family:var(--sans); font-weight:600; font-size:13px; letter-spacing:.05em; text-transform:uppercase; text-decoration:none; padding:6px 0; border-bottom:2px solid transparent;}
+.tabs a:hover{border-bottom-color:var(--indigo);}
+.tabs .cta{border-bottom-color:var(--indigo);}
+#nav-toggle{position:absolute; opacity:0; pointer-events:none;}
+.burger{display:none; font-family:var(--sans); font-weight:600; font-size:13px; letter-spacing:.05em; text-transform:uppercase; border:1px solid var(--ink); padding:8px 12px; cursor:pointer; background:none;}
+#nav-toggle:focus-visible ~ .burger{outline:2px solid var(--indigo); outline-offset:3px;}
+
+/* ---------- Intro strip ---------- */
+.intro{padding:44px 0 8px;}
+.intro-kicker{font-family:var(--mono); font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--indigo); margin:0 0 10px; max-width:none;}
+.intro h1{font-size:clamp(2rem,4vw,2.8rem); font-weight:500; letter-spacing:-.01em; margin-bottom:10px;}
+.intro .role{font-family:var(--sans); font-weight:600; font-size:13.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--soft); margin:0 0 18px; max-width:none;}
+.intro-links{display:flex; flex-wrap:wrap; gap:8px 20px; font-family:var(--mono); font-size:13px; margin-bottom:6px;}
+
+/* ---------- The research network ---------- */
+.network{padding:24px 0 0;}
+.network-head{display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:10px 24px; margin-bottom:6px;}
+.network-label{font-family:var(--mono); font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--faint);}
+.overview-btn{font-family:var(--sans); font-weight:600; font-size:12.5px; letter-spacing:.03em; text-transform:uppercase; background:none; border:1px solid var(--line); color:var(--soft); padding:6px 12px; cursor:pointer; border-radius:2px;}
+.overview-btn:hover{border-color:var(--ink); color:var(--ink);}
+.overview-btn[hidden]{display:none;}
+
+.graph-shell{display:none;}
+.js .graph-shell{display:grid; grid-template-columns:1.35fr 1fr; grid-template-rows:520px; gap:0; border:1px solid var(--hair); background:var(--panel);}
+.graph-stage{position:relative; height:100%; border-right:1px solid var(--hair);}
+.graph-stage svg{position:absolute; inset:0; width:100%; height:100%; overflow:visible;}
+.graph-stage svg line{stroke:var(--line); stroke-width:1.2;}
+.js .graph-stage svg line{transition:opacity .2s ease;}
+
+.node{position:absolute; transform:translate(-50%,-50%); background:none; border:none; padding:0; cursor:pointer; display:flex; flex-direction:column; align-items:center; gap:7px; color:var(--ink); text-align:center;}
+.node .dot{width:9px; height:9px; border-radius:50%; background:var(--indigo); box-shadow:0 0 0 4px rgba(72,83,140,.12);}
+.node .lbl{font-family:var(--sans); font-weight:600; font-size:12.5px; letter-spacing:.02em; line-height:1.25; max-width:11ch;}
+.node:hover .dot, .node:focus-visible .dot{background:var(--ink); box-shadow:0 0 0 5px rgba(34,37,42,.12);}
+.node.center{cursor:default;}
+.node.center .dot{width:13px; height:13px; background:var(--ink);}
+.node.center .lbl{font-family:var(--serif); font-weight:600; font-size:16px; max-width:16ch; letter-spacing:0;}
+.node.leaf .dot{width:7px; height:7px; background:var(--indigo-soft);}
+.node.leaf{cursor:default;}
+.node.leaf .lbl{font-family:var(--mono); font-weight:400; font-size:11.5px; color:var(--soft); text-transform:none; letter-spacing:0;}
+.node.area[aria-current="true"] .dot{background:var(--ink); box-shadow:0 0 0 5px rgba(34,37,42,.14);}
+
+.panel{padding:30px 28px; display:flex; flex-direction:column; height:100%; overflow-y:auto;}
+.panel-eyebrow{font-family:var(--mono); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--indigo); margin-bottom:10px; max-width:none;}
+.panel h2{font-size:1.5rem; font-weight:600; margin-bottom:12px;}
+.panel p.desc{font-size:1.02rem; color:var(--ink); max-width:none; margin-bottom:20px;}
+.panel-group{margin-top:auto; padding-top:14px; border-top:1px solid var(--hair);}
+.panel-group + .panel-group{border-top:none; padding-top:0; margin-top:14px;}
+.panel-group h3{font-family:var(--mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--faint); margin-bottom:8px; font-weight:500;}
+.panel-list{margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:6px;}
+.panel-list a{font-size:14.5px; text-decoration-color:var(--hair);}
+.panel-list a:hover{text-decoration-color:var(--indigo-soft);}
+
+/* No-JS / plain fallback: shown when JS hasn't run */
+.plain-index{border-top:1px solid var(--hair); margin-top:18px;}
+.js .plain-index{display:none;}
+.plain-area{padding:22px 0; border-bottom:1px solid var(--hair);}
+.plain-area h2{font-size:1.2rem; margin-bottom:6px;}
+.plain-area .topics{font-family:var(--mono); font-size:12.5px; color:var(--soft); max-width:none;}
+
+/* Mobile: native accordion instead of the graph, no JS required */
+.accordion{display:none;}
+.acc-item{border-bottom:1px solid var(--hair);}
+.acc-item:first-child{border-top:1px solid var(--hair);}
+.acc-item summary{font-family:var(--sans); font-weight:600; font-size:14.5px; letter-spacing:.02em; padding:16px 2px; cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center;}
+.acc-item summary::-webkit-details-marker{display:none;}
+.acc-item summary::after{content:"+"; font-family:var(--mono); font-size:18px; color:var(--indigo);}
+.acc-item[open] summary::after{content:"–";}
+.acc-body{padding:0 2px 18px;}
+.acc-body p{font-size:.98rem;}
+
+/* ---------- Sections ---------- */
+section{padding:64px 0;}
+.wrap > section + section{border-top:1px solid var(--hair);}
+.split{display:grid; grid-template-columns:180px minmax(0,1fr); column-gap:52px;}
+.split > h2{grid-column:1; grid-row:1 / span 40; align-self:start; position:sticky; top:90px;
+  font-family:var(--mono); font-size:12.5px; font-weight:500; letter-spacing:.1em; text-transform:uppercase; color:var(--faint); line-height:1.45;}
+.split > *:not(h2){grid-column:2;}
+.lede{max-width:62ch; font-size:1.1rem; color:var(--ink);}
+
+/* ---------- Catalogue zone (kept, scoped) ---------- */
+.catalogue-zone{background:var(--cat-page); margin:0 calc(50% - 50vw); padding:64px calc(50vw - 50%);}
+.catalogue-zone .split > h2{color:var(--cat-red); opacity:.85;}
+.catalogue-zone .split > h2::before{content:""; display:block; width:28px; height:3px; background:var(--cat-red); margin-bottom:10px;}
+.pub-kicker{font-family:var(--type); font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--cat-red); max-width:none; margin:2px 0 10px;}
+.pub-note{font-family:var(--type); font-size:13.5px; color:var(--soft); max-width:none; margin-bottom:22px;}
+.tabs-row{display:none;}
+.js .tabs-row{display:flex; flex-wrap:wrap; gap:4px; align-items:flex-end; padding-left:14px; position:relative; z-index:1;}
+.tab{position:relative; top:1px; font-family:var(--type); font-size:13px; letter-spacing:.04em; text-transform:uppercase; color:var(--ink); background:#F3EFE1; border:1px solid var(--cat-tray-edge); border-bottom:none; border-radius:7px 7px 0 0; padding:9px 15px 8px; cursor:pointer;}
+.tab:hover{background:#FAF7EC;}
+.tab .n{color:var(--cat-red); font-weight:700; margin-left:6px;}
+.tab[aria-pressed="true"]{background:var(--cat-tray); font-weight:700; padding-bottom:11px; z-index:2;}
+.drawer{background:var(--cat-tray); border:1px solid var(--cat-tray-edge); padding:34px 24px 34px 0; display:flex; flex-direction:column; align-items:center; gap:28px;}
+
+.card-wrap{container-type:inline-size; width:min(100%,175mm); scroll-margin-top:100px;}
+.card-wrap[hidden]{display:none;}
+.card{position:relative; aspect-ratio:5/3; font-family:var(--type); --lh:1.5; font-size:15px; font-size:max(2.232cqw,10.4px); line-height:var(--lh); color:var(--ink);
+  background:var(--cat-card); border:1px solid rgba(29,27,23,.18); border-radius:.5em;
+  box-shadow:0 1px 0 rgba(255,255,255,.5) inset, 0 7px 14px -9px rgba(29,27,23,.55); font-variant-ligatures:none;
+  transition:transform .15s ease, box-shadow .15s ease, outline-color .2s ease;
+  outline:3px solid transparent; outline-offset:3px;}
+.card-wrap:target .card{outline-color:var(--indigo);}
+.card.linked, .card.linked .card-body{cursor:pointer;}
+.card:hover{transform:translateY(-3px); box-shadow:0 1px 0 rgba(255,255,255,.5) inset, 0 12px 20px -10px rgba(29,27,23,.6);}
+@media (prefers-reduced-motion:reduce){.card{transition:none;} .card:hover{transform:none;}}
+.card::before{content:""; position:absolute; left:0; right:0; top:3.4em; bottom:0; border-radius:0 0 .5em .5em;
+  background:linear-gradient(var(--cat-red),var(--cat-red)) 0 0 / 100% .11em no-repeat,
+             repeating-linear-gradient(to bottom, transparent 0, transparent calc(var(--lh)*1em - 1px), var(--cat-rule-blue) calc(var(--lh)*1em - 1px), var(--cat-rule-blue) calc(var(--lh)*1em));
+  background-position:0 0, 0 .1em; opacity:.85; pointer-events:none;}
+.card::after{content:""; position:absolute; left:50%; bottom:7.5cqw; width:5cqw; height:5cqw; margin-left:-2.5cqw; border-radius:50%;
+  background:var(--cat-tray); box-shadow:inset 0 1px 3px rgba(0,0,0,.5), 0 1px 0 rgba(255,255,255,.4);}
+.card-top{position:absolute; left:2.4em; right:2.4em; top:.75em; height:2.4em;}
+.acc{font-weight:700; letter-spacing:.05em;}
+.stamp{position:absolute; right:0; top:-.1em; transform:rotate(-5deg); font-weight:700; letter-spacing:.14em; font-size:.92em; line-height:1.3;
+  color:var(--cat-red); border:.16em solid currentColor; border-radius:.2em; padding:.05em .55em .05em .7em; opacity:.88; mix-blend-mode:multiply;}
+.card-body{position:absolute; left:2.4em; right:2.4em; top:3.5em; bottom:13cqw; overflow:hidden;}
+.card-body p{margin:0; max-width:none; color:var(--ink);}
+.card-body a{text-decoration-color:var(--cat-red);}
+.entry{margin-left:.8em;}
+.desc,.note,.tracings{margin-left:.8em; text-indent:3ch;}
+.note{color:var(--soft);}
+.tracings{color:var(--soft);}
+.brief{display:none;}
+@container (max-width:470px){
+  .card{--lh:1.4;}
+  .tracings,.opt,.full{display:none;}
+  .brief{display:inline;}
+}
+@container (max-width:300px){
+  .card{font-size:9.2px;}
+}
+
+/* ---------- Projects: quiet ruled list ---------- */
+.proj-list{margin-top:8px;}
+.proj{display:grid; grid-template-columns:210px minmax(0,1fr) auto; gap:8px 28px; padding:22px 0; border-top:1px solid var(--hair); align-items:start; scroll-margin-top:100px;}
+.proj:first-child{border-top-color:var(--ink);}
+.proj:target{background:rgba(72,83,140,.05);}
+.proj-name{font-family:var(--mono); font-weight:500; font-size:15px;}
+.proj-dl{display:grid; grid-template-columns:repeat(3,1fr); gap:6px 22px; margin:0;}
+.proj-dl dt{font-family:var(--mono); font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--indigo);}
+.proj-dl dd{margin:0; font-size:.95rem; line-height:1.45; color:var(--soft);}
+.proj-link{font-family:var(--sans); font-weight:600; font-size:13px; white-space:nowrap;}
+
+/* ---------- Pipeline: manuscripts under review ---------- */
+.pipe-list{margin:8px 0 0; padding:0; list-style:none; counter-reset:pipe;}
+.pipe{display:grid; grid-template-columns:36px minmax(0,1fr) auto; gap:4px 24px; padding:18px 0; border-top:1px solid var(--hair); counter-increment:pipe; scroll-margin-top:100px;}
+.pipe:first-child{border-top-color:var(--ink);}
+.pipe:target{background:rgba(72,83,140,.05);}
+.pipe::before{content:counter(pipe,decimal-leading-zero); grid-row:1 / span 3; font-family:var(--mono); font-size:13px; color:var(--faint); padding-top:3px;}
+.pipe-title{grid-column:2; font-size:1.02rem; line-height:1.4; color:var(--ink);}
+.pipe-venue{grid-column:2; font-size:.92rem; color:var(--soft); margin-top:2px;}
+.pipe-auth{grid-column:2; font-family:var(--mono); font-size:12.5px; color:var(--soft);}
+.pipe-status{grid-column:3; grid-row:1; align-self:start; font-family:var(--mono); font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--indigo); border:1px solid var(--indigo-soft); border-radius:2px; padding:3px 8px; white-space:nowrap;}
+@media (max-width:620px){.pipe{grid-template-columns:30px minmax(0,1fr);} .pipe-status{grid-column:2; grid-row:auto; justify-self:start; margin-top:6px;}}
+
+/* ---------- About ---------- */
+.about-grid{display:grid; grid-template-columns:1fr 220px; gap:40px; align-items:start;}
+.about-portrait{margin:0; background:var(--panel); padding:8px; border:1px solid var(--hair);}
+.about-portrait img{width:100%; aspect-ratio:4/4.6; object-fit:cover; object-position:center 12%;}
+.about-portrait figcaption{font-family:var(--mono); font-size:11px; color:var(--soft); padding:8px 2px 0;}
+.timeline{margin:10px 0 0; padding:0; list-style:none;}
+.timeline li{display:grid; grid-template-columns:130px 1fr; gap:18px; padding:13px 0; border-top:1px solid var(--hair);}
+.timeline li:first-child{border-top-color:var(--ink);}
+.timeline .yr{font-family:var(--mono); font-size:13px; color:var(--soft); padding-top:2px;}
+.timeline .what strong{font-weight:600;}
+.timeline .what span{display:block; font-size:.92rem; color:var(--soft);}
+@media (max-width:760px){.about-grid{grid-template-columns:1fr;} .about-portrait{max-width:220px;}}
+
+/* ---------- Milestones (was: Recognition list) ---------- */
+.milestones{margin:0; padding:0; list-style:none; display:flex; flex-direction:column;}
+.milestones li{display:grid; grid-template-columns:80px 1fr; gap:20px; padding:14px 0; border-top:1px solid var(--hair);}
+.milestones li:first-child{border-top-color:var(--ink);}
+.milestones .yr{font-family:var(--mono); font-size:13px; color:var(--indigo); padding-top:2px;}
+.milestones strong{font-weight:600;}
+
+/* ---------- Cover photo ---------- */
+.cover{position:relative; overflow:hidden; background:#1c1f27; min-height:480px; display:flex; align-items:center; border-bottom:1px solid var(--hair);}
+.cover-img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:78% 35%;}
+.cover-shade{position:absolute; inset:0; background:linear-gradient(90deg, rgba(20,22,30,.92) 0%, rgba(20,22,30,.78) 38%, rgba(20,22,30,.25) 65%, rgba(20,22,30,0) 80%);}
+.cover-text{position:relative; width:100%; padding-top:56px; padding-bottom:56px;}
+.cover-text > *{max-width:540px;}
+.cover .intro-kicker{color:#C9CEEA;}
+.cover h1{color:#fff;}
+.cover .role{color:#D9DBE2;}
+.cover .intro-links a{color:#fff; text-decoration-color:rgba(255,255,255,.5);}
+.cover .news-flag{color:#fff; background:rgba(255,255,255,.08); border-color:rgba(255,255,255,.45);}
+.cover .news-flag:hover{background:rgba(255,255,255,.16); border-color:#fff;}
+.cover-cap{position:absolute; right:18px; bottom:10px; margin:0; max-width:none; font-family:var(--mono); font-size:11px; color:rgba(255,255,255,.85); text-shadow:0 1px 3px rgba(0,0,0,.7);}
+@media (max-width:760px){
+  .cover{display:block; min-height:0; background:var(--page);}
+  .cover-img{position:static; height:250px; object-position:85% 30%;}
+  .cover-shade{display:none;}
+  .cover-text{padding-top:28px; padding-bottom:8px;}
+  .cover .intro-kicker{color:var(--indigo);} .cover h1{color:var(--ink);} .cover .role{color:var(--soft);}
+  .cover .intro-links a{color:var(--ink); text-decoration-color:var(--indigo-soft);}
+  .cover .news-flag{color:var(--ink); background:rgba(72,83,140,.05); border-color:var(--indigo-soft);}
+  .cover-cap{display:none;}
+}
+
+/* ---------- News flag (intro) ---------- */
+.news-flag{display:inline-flex; align-items:baseline; gap:12px; margin-top:18px; padding:10px 16px; border:1px solid var(--indigo-soft); background:rgba(72,83,140,.05); font-family:var(--sans); font-weight:500; font-size:14px; line-height:1.45; color:var(--ink); text-decoration:none;}
+.news-flag:hover{border-color:var(--indigo); background:rgba(72,83,140,.09);}
+.news-tag{font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#fff; background:var(--indigo); padding:2px 7px; flex:none;}
+
+/* ---------- Stamp variant: presented ---------- */
+.stamp.done{color:var(--indigo);}
+
+/* ---------- ASIS&T 2026 conference report ---------- */
+.conf-kicker{font-family:var(--mono); font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--indigo); margin:0 0 8px; max-width:none;}
+.conf-title{font-size:clamp(1.6rem,3vw,2.1rem); font-weight:500; letter-spacing:-.01em; margin-bottom:14px;}
+.conf-hero{margin:22px 0 8px; background:var(--panel); border:1px solid var(--hair); padding:8px;}
+.conf-hero img{width:100%; height:auto;}
+.conf-hero figcaption, .gallery figcaption{font-family:var(--mono); font-size:11.5px; line-height:1.45; color:var(--soft); padding:8px 2px 2px;}
+.contribs{list-style:none; margin:26px 0 8px; padding:0; display:grid; grid-template-columns:repeat(3,1fr); gap:0 28px;}
+.contribs li{border-top:1px solid var(--ink); padding-top:12px;}
+.contribs .ctype{display:block; font-family:var(--mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--indigo); margin-bottom:6px;}
+.contribs .ctitle{display:block; font-size:1rem; line-height:1.4; color:var(--ink); margin-bottom:6px;}
+.contribs .cwhere{display:block; font-size:.9rem; line-height:1.45; color:var(--soft);}
+.conf-video{margin:34px 0 0;}
+.conf-video video{width:100%; height:auto; display:block; background:#111; border:1px solid var(--hair);}
+.conf-video figcaption{font-family:var(--mono); font-size:11.5px; line-height:1.45; color:var(--soft); padding:8px 2px 2px;}
+.gallery-note{font-family:var(--mono); font-size:11.5px; color:var(--faint); margin:36px 0 0; max-width:none;}
+.gallery-head{font-family:var(--sans); font-size:13px; font-weight:600; letter-spacing:.05em; text-transform:uppercase; color:var(--indigo); margin:30px 0 12px; padding-top:12px; border-top:1px solid var(--hair); max-width:none;}
+.gallery{display:grid; grid-template-columns:repeat(3,1fr); gap:14px;}
+.gallery figure{margin:0; background:var(--panel); border:1px solid var(--hair); padding:6px;}
+.gallery a{display:block; overflow:hidden;}
+.gallery img{width:100%; aspect-ratio:4/3; object-fit:cover; transition:transform .3s ease;}
+.gallery a:hover img{transform:scale(1.03);}
+.gallery .tall img{aspect-ratio:3/4;}
+.gallery .wide{grid-column:span 2;}
+.gallery .wide img{aspect-ratio:16/9;}
+@media (prefers-reduced-motion:reduce){.gallery img{transition:none;} .gallery a:hover img{transform:none;}}
+@media (max-width:900px){.contribs{grid-template-columns:1fr; gap:18px;}}
+@media (max-width:620px){.gallery{grid-template-columns:1fr 1fr; gap:10px;} .gallery figure:last-child:nth-child(odd){grid-column:span 2;}}
+
+/* ---------- Collaborate ---------- */
+.area-card{padding:24px 0; border-top:1px solid var(--hair);}
+.area-card:first-of-type{border-top:none; padding-top:4px;}
+.area-card h3{font-size:1.2rem; margin-bottom:6px;}
+.topics{font-family:var(--mono); font-size:13px; color:var(--soft); max-width:none; margin:8px 0 0;}
+.contrib-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:24px 36px; margin-top:8px;}
+.contrib{border-top:1px solid var(--ink); padding-top:10px;}
+.contrib h3{font-size:1.05rem; margin-bottom:4px;}
+.contrib p{margin:0; font-size:.96rem;}
+.btn{display:inline-block; font-family:var(--sans); font-weight:600; font-size:13.5px; letter-spacing:.03em; text-transform:uppercase; line-height:1.2; padding:13px 20px; border:1.5px solid var(--ink); text-decoration:none;}
+.btn-primary{background:var(--ink); color:#fff;}
+.btn-primary:hover{background:var(--indigo); border-color:var(--indigo); color:#fff; text-decoration:none;}
+.btn-outline{background:transparent; color:var(--ink);}
+.btn-outline:hover{background:var(--ink); color:#fff; text-decoration:none;}
+.cta-row{display:flex; flex-wrap:wrap; gap:12px; margin:22px 0 4px;}
+
+/* ---------- Contact ---------- */
+#contact{border-top:1px solid var(--ink); padding:72px 0 84px;}
+#contact h2{font-size:clamp(1.9rem,4vw,2.7rem); font-weight:500; letter-spacing:-.01em; max-width:22ch; margin-bottom:16px;}
+.contact-links{display:flex; flex-wrap:wrap; gap:8px 22px; margin:20px 0 26px; font-family:var(--mono); font-size:13.5px;}
+footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
+.footer-note{font-family:var(--mono); font-size:12px; letter-spacing:.02em; color:var(--soft); margin:0; max-width:none;}
+
+/* ---------- Responsive ---------- */
+@media (max-width:900px){
+  .split{display:block;}
+  .split > h2{position:static; margin-bottom:20px;}
+  .proj{grid-template-columns:1fr;}
+  .proj-dl{grid-template-columns:1fr;}
+  .contrib-grid{grid-template-columns:1fr;}
+}
+@media (min-width:861px){
+  #nav-toggle{visibility:hidden;}
+}
+@media (max-width:860px){
+  .tabs{position:absolute; top:62px; left:0; right:0; background:var(--page); flex-direction:column; align-items:stretch; gap:0; border-bottom:1px solid var(--ink); display:none;}
+  .tabs li{border-top:1px solid var(--hair);}
+  .tabs li:first-child{border-top:none;}
+  .tabs a{display:block; padding:14px 32px; border-bottom:none;}
+  #nav-toggle:checked ~ .tabs{display:flex;}
+  .burger{display:block;}
+}
+/* Below this width: graph becomes an accordion, always, JS or not. */
+@media (max-width:760px){
+  .js .graph-shell, .graph-shell{display:none !important;}
+  .plain-index{display:none !important;}
+  .accordion{display:block;}
+  body{font-size:17px;}
+  .wrap,.nav-inner{padding-left:20px; padding-right:20px;}
+  .tabs a{padding-left:20px; padding-right:20px;}
+  section{padding:52px 0;}
+  .catalogue-zone{padding-left:0; padding-right:0;}
+  .drawer{padding:22px 8px 22px 0;}
+  .js .tabs-row{padding-left:0; gap:6px; margin-bottom:12px;}
+  .tab{top:0; border:1px solid var(--cat-tray-edge); border-radius:5px; padding:8px 12px;}
+  .tab[aria-pressed="true"]{padding-bottom:8px;}
+}
+
+/* ---------- Print: catalogue cards at true size ---------- */
+@page{size:A4 landscape; margin:10mm;}
+@media print{
+  :root{--cat-tray:#fff; --cat-page:#fff; --page:#fff;}
+  body{background:#fff;}
+  nav,.skip,.cover,.intro,.network,#about,#asist2026,#recognition,#pipeline,#collaborate,#contact,footer,.tabs-row,.pub-note,.split > h2{display:none !important;}
+  main,.wrap{display:block; max-width:none; padding:0;}
+  .catalogue-zone{margin:0; padding:0;}
+  #publications{display:block !important; padding:0; border:0;}
+  .drawer{background:none; border:0; padding:0; box-shadow:none; display:grid; grid-template-columns:repeat(2,125mm); gap:8mm; justify-content:center;}
+  .card-wrap[hidden]{display:block;}
+  .card-wrap{width:125mm; break-inside:avoid;}
+  .card{box-shadow:none; border:.25mm solid #888; outline:none; -webkit-print-color-adjust:exact; print-color-adjust:exact;}
+  .card:hover{transform:none;}
+  .card::after{box-shadow:inset 0 0 0 .25mm #888;}
+  a{text-decoration:none;}
+}
+.page-head{padding-top:40px; padding-bottom:0;}
+.conf-video{max-width:880px;}
+.back{font-family:var(--mono); font-size:13px;}
+#asist2026{padding-top:24px;}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-name">KUMAR SUMIT</a>
+    <input type="checkbox" id="nav-toggle" aria-label="Toggle menu">
+    <label for="nav-toggle" class="burger">Menu</label>
+    <ul class="tabs">
+      <li><a href="asist2026.html" class="cta">ASIS&amp;T 2026</a></li>
+      <li><a href="index.html#network">Research</a></li>
+      <li><a href="index.html#publications">Work</a></li>
+      <li><a href="Kumar_Sumit_CV.pdf" target="_blank" rel="noopener">CV</a></li>
+      <li><a href="index.html#collaborate">Collaborate</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+<div class="wrap page-head">
+  <p><a class="back" href="index.html">&larr; Back to home</a></p>
+</div>
+<div class="wrap">
+<section id="asist2026">
+  <div>
+    <p class="conf-kicker">89th Annual Meeting · 6–10 November 2026 · Bangkok, Thailand</p>
+    <h3 class="conf-title">An Ignite talk, the Doctoral Colloquium and a poster</h3>
+    <p class="lede">I travelled to Bangkok for the Annual Meeting of the Association for Information Science and Technology, where I gave an Ignite talk on my work-in-progress long paper at the METSTI Annual Symposium of SIG-MET and SIG-STI, discussed my doctoral research in the Doctoral Colloquium, and presented a poster on culturally grounded retrieval for Indigenous multilingual OPACs. Five days of sessions, posters and riverside conversations with information scientists from around the world.</p>
+    <ul class="contribs">
+      <li><span class="ctype">Ignite talk · Long paper (WIP)</span><a class="ctitle" href="index.html#ks-2026-10">Beyond publication growth: measuring semantic maturity in scholarly topics</a><span class="cwhere">Combined SIG-MET &amp; SIG-STI Symposium on informetric, scientometric, scientific and technical information research · 6 Nov.</span></li>
+      <li><span class="ctype">Doctoral Colloquium</span><a class="ctitle" href="index.html#ks-2026-11">Design, development and evaluation of a multilingual semantic library OPAC module for Scheduled Languages of India</a><span class="cwhere">Doctoral research presented for feedback from senior researchers</span></li>
+      <li><span class="ctype">Poster #29</span><a class="ctitle" href="index.html#ks-2026-12">Bridging representation gaps: culturally grounded retrieval in Indigenous multilingual OPACs</a><span class="cwhere">Poster session · with co-authors from Mizoram University</span></li>
+    </ul>
+    <!-- VIDEO: to replace it, upload a new file named asist2026-ignite-talk.mp4 (keep under 25 MB for GitHub). -->
+    <figure class="conf-video">
+      <p class="gallery-head">Watch the Ignite talk</p>
+      <video controls preload="none" playsinline poster="asist2026-ignite-talk-poster.jpg" width="720" height="496">
+        <source src="asist2026-ignite-talk.mp4" type="video/mp4">
+        Your browser can’t play this video. <a href="asist2026-ignite-talk.mp4">Download it instead</a>.
+      </video>
+      <figcaption>“Beyond Publication Growth: Measuring Semantic Maturity in Scholarly Topics” — Ignite talk, METSTI Annual Symposium 2026, Bangkok · 3 min 48 s</figcaption>
+    </figure>
+    <!--
+      PHOTO GALLERY — HOW TO EDIT
+      Each photo is one line: <figure> ... </figure>
+        src="asist2026-NAME.jpg"   = the photo file (it must be uploaded to the same place as index.html)
+        alt="..."                  = description for screen readers (not shown on the page)
+        <figcaption>...</figcaption> = THE CAPTION shown under the photo. Change only the words inside.
+      TO ADD A PHOTO: upload the file (e.g. asist2026-new.jpg), copy one whole <figure> ... </figure> line,
+      paste it inside the group where you want it, and change the two file names and the caption.
+      TO REMOVE A PHOTO: delete its whole <figure> ... </figure> line.
+      TO ADD A NEW GROUP: copy a <p class="gallery-head">...</p> heading and the <div class="gallery">...</div> after it.
+      Write & as &amp; inside captions.
+    -->
+    <p class="gallery-note">Click any photo to see it full size.</p>
+    <p class="gallery-head">Arriving at the meeting</p>
+    <div class="gallery">
+      <figure><a href="asist2026-badge-day.jpg" target="_blank" rel="noopener"><img src="asist2026-badge-day.jpg" alt="Kumar Sumit in a suit with his conference badge, taking a mirror selfie in a session room" loading="lazy" style="object-position:center 20%"></a><figcaption>Ready for day one</figcaption></figure>
+      <figure><a href="asist2026-badge.jpg" target="_blank" rel="noopener"><img src="asist2026-badge.jpg" alt="Hand holding a name badge reading Kumar Sumit, Mizoram University, ASIS&amp;T 2026 Bangkok" loading="lazy" style="object-position:center 50%"></a><figcaption>Badge on day one — Mizoram University, Aizawl</figcaption></figure>
+      <figure><a href="asist2026-registration-standee.jpg" target="_blank" rel="noopener"><img src="asist2026-registration-standee.jpg" alt="Kumar Sumit and a fellow attendee beside the ASIS&amp;T 2026 Bangkok yaksha standee" loading="lazy" style="object-position:center 20%"></a><figcaption>At registration, beside the meeting’s yaksha mascot</figcaption></figure>
+      <figure><a href="asist2026-yaksha-standee.jpg" target="_blank" rel="noopener"><img src="asist2026-yaksha-standee.jpg" alt="Standee of a blue Thai yaksha guardian holding an ASIS&amp;T 2026 Bangkok sign" loading="lazy" style="object-position:center 20%"></a><figcaption>The ASIS&amp;T 2026 Bangkok yaksha mascot</figcaption></figure>
+      <figure><a href="asist2026-session-roundtable.jpg" target="_blank" rel="noopener"><img src="asist2026-session-roundtable.jpg" alt="Attendees applauding around tables in a meeting room" loading="lazy" style="object-position:center 50%"></a><figcaption>A roundtable session during the meeting</figcaption></figure>
+      <figure><a href="asist2026-reception-sign.jpg" target="_blank" rel="noopener"><img src="asist2026-reception-sign.jpg" alt="Kumar Sumit and a fellow attendee standing beside a reception sign" loading="lazy" style="object-position:center 20%"></a><figcaption>At the reception entrance</figcaption></figure>
+    </div>
+    <p class="gallery-head">Poster #29 and the poster hall</p>
+    <div class="gallery">
+      <figure><a href="asist2026-poster-presenting.jpg" target="_blank" rel="noopener"><img src="asist2026-poster-presenting.jpg" alt="Kumar Sumit pointing to his poster in the poster hall" loading="lazy" style="object-position:center 20%"></a><figcaption>Presenting poster #29 in the poster hall</figcaption></figure>
+      <figure><a href="asist2026-poster-discussion.jpg" target="_blank" rel="noopener"><img src="asist2026-poster-discussion.jpg" alt="Kumar Sumit explaining his poster to an attendee" loading="lazy" style="object-position:center 20%"></a><figcaption>Talking a visitor through the poster</figcaption></figure>
+      <figure><a href="asist2026-poster-29.jpg" target="_blank" rel="noopener"><img src="asist2026-poster-29.jpg" alt="Selfie of three attendees in front of poster 29" loading="lazy" style="object-position:center 50%"></a><figcaption>At poster #29 with fellow attendees</figcaption></figure>
+      <figure><a href="asist2026-poster-hall-1.jpg" target="_blank" rel="noopener"><img src="asist2026-poster-hall-1.jpg" alt="Kumar Sumit with a fellow attendee among the poster boards" loading="lazy" style="object-position:center 20%"></a><figcaption>Conversations in the poster hall</figcaption></figure>
+      <figure><a href="asist2026-poster-hall-2.jpg" target="_blank" rel="noopener"><img src="asist2026-poster-hall-2.jpg" alt="Kumar Sumit with an attendee in the poster hall" loading="lazy" style="object-position:center 20%"></a><figcaption>More conversations between the poster boards</figcaption></figure>
+      <figure><a href="asist2026-evening-reception.jpg" target="_blank" rel="noopener"><img src="asist2026-evening-reception.jpg" alt="Selfie of three attendees holding drinks in the poster hall" loading="lazy" style="object-position:center 50%"></a><figcaption>Poster-session reception</figcaption></figure>
+    </div>
+    <p class="gallery-head">Receptions and new colleagues</p>
+    <div class="gallery">
+      <figure><a href="asist2026-reception-poster-hall.jpg" target="_blank" rel="noopener"><img src="asist2026-reception-poster-hall.jpg" alt="Selfie of four attendees holding drinks at an outdoor terrace reception" loading="lazy" style="object-position:center 50%"></a><figcaption>Welcome drinks on the terrace</figcaption></figure>
+      <figure><a href="asist2026-riverside-reception-1.jpg" target="_blank" rel="noopener"><img src="asist2026-riverside-reception-1.jpg" alt="Four attendees raising glasses at a riverside reception with the Bangkok skyline behind" loading="lazy" style="object-position:center 50%"></a><figcaption>Riverside reception at dusk</figcaption></figure>
+      <figure><a href="asist2026-riverside-reception-2.jpg" target="_blank" rel="noopener"><img src="asist2026-riverside-reception-2.jpg" alt="Selfie of four attendees at the evening reception" loading="lazy" style="object-position:center 50%"></a><figcaption>New colleagues at the riverside reception</figcaption></figure>
+      <figure><a href="asist2026-riverside-friends.jpg" target="_blank" rel="noopener"><img src="asist2026-riverside-friends.jpg" alt="Selfie of three attendees by the river with the Bangkok skyline behind" loading="lazy" style="object-position:center 50%"></a><figcaption>By the river at sunset</figcaption></figure>
+      <figure><a href="asist2026-reception-selfie-1.jpg" target="_blank" rel="noopener"><img src="asist2026-reception-selfie-1.jpg" alt="Selfie of four attendees at an outdoor reception" loading="lazy" style="object-position:center 50%"></a><figcaption>Catching up at the reception</figcaption></figure>
+      <figure><a href="asist2026-dinner-table.jpg" target="_blank" rel="noopener"><img src="asist2026-dinner-table.jpg" alt="Selfie of Kumar Sumit and a fellow attendee at a dinner table" loading="lazy" style="object-position:center 50%"></a><figcaption>Conversations over dinner</figcaption></figure>
+      <figure><a href="asist2026-night-selfie.jpg" target="_blank" rel="noopener"><img src="asist2026-night-selfie.jpg" alt="Selfie of Kumar Sumit and a fellow attendee at a night event" loading="lazy" style="object-position:center 50%"></a><figcaption>Thumbs up at the evening event</figcaption></figure>
+      <figure><a href="asist2026-red-lights-selfie.jpg" target="_blank" rel="noopener"><img src="asist2026-red-lights-selfie.jpg" alt="Selfie of three attendees in front of a red light projection" loading="lazy" style="object-position:center 50%"></a><figcaption>Under the light projections</figcaption></figure>
+    </div>
+    <p class="gallery-head">Bangkok evenings</p>
+    <div class="gallery">
+      <figure><a href="asist2026-chao-phraya-night.jpg" target="_blank" rel="noopener"><img src="asist2026-chao-phraya-night.jpg" alt="Three attendees seated by the river at night with illuminated buildings behind" loading="lazy" style="object-position:center 50%"></a><figcaption>An evening on the Chao Phraya, ICONSIAM across the water</figcaption></figure>
+      <figure><a href="asist2026-riverside-reception-3.jpg" target="_blank" rel="noopener"><img src="asist2026-riverside-reception-3.jpg" alt="Kumar Sumit and a fellow attendee by the river at night" loading="lazy" style="object-position:center 50%"></a><figcaption>By the Chao Phraya after the reception</figcaption></figure>
+      <figure><a href="asist2026-cultural-night-1.jpg" target="_blank" rel="noopener"><img src="asist2026-cultural-night-1.jpg" alt="A performer in traditional Thai dress singing in front of the ASIS&amp;T 2026 logo" loading="lazy" style="object-position:center 20%"></a><figcaption>Thai cultural night</figcaption></figure>
+      <figure><a href="asist2026-cultural-night-2.jpg" target="_blank" rel="noopener"><img src="asist2026-cultural-night-2.jpg" alt="Two performers in traditional Thai dress at a DJ table" loading="lazy" style="object-position:center 72%"></a><figcaption>Music on stage at the cultural night</figcaption></figure>
+      <figure><a href="asist2026-thai-food-1.jpg" target="_blank" rel="noopener"><img src="asist2026-thai-food-1.jpg" alt="Trays of Thai canapés on a buffet table" loading="lazy" style="object-position:center 50%"></a><figcaption>Thai canapés at the reception</figcaption></figure>
+      <figure><a href="asist2026-thai-food-2.jpg" target="_blank" rel="noopener"><img src="asist2026-thai-food-2.jpg" alt="Buffet table with platters of Thai food and sushi" loading="lazy" style="object-position:center 50%"></a><figcaption>The reception buffet</figcaption></figure>
+    </div>
+  </div>
+</section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="footer-note">Kumar Sumit · Department of Library and Information Science, Mizoram University · Aizawl, India · <a href="index.html">Home</a></p>
+  </div>
+</footer>
+</body>
+</html>

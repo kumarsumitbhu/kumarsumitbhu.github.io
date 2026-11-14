@@ -292,6 +292,16 @@ section{padding:64px 0;}
 @media (max-width:900px){.contribs{grid-template-columns:1fr; gap:18px;}}
 @media (max-width:620px){.gallery{grid-template-columns:1fr 1fr; gap:10px;} .gallery figure:last-child:nth-child(odd){grid-column:span 2;}}
 
+/* ---------- ASIS&T teaser (home) ---------- */
+.teaser{display:grid; grid-template-columns:260px minmax(0,1fr); gap:32px; align-items:start;}
+.teaser-img{display:block; background:var(--panel); border:1px solid var(--hair); padding:6px;}
+.teaser-img img{width:100%; aspect-ratio:4/5; object-fit:cover; object-position:center 25%;}
+.teaser-list{list-style:none; margin:4px 0 22px; padding:0;}
+.teaser-list li{padding:9px 0; border-top:1px solid var(--hair); font-size:1rem; color:var(--soft);}
+.teaser-list li:last-child{border-bottom:1px solid var(--hair);}
+.teaser-list strong{color:var(--ink); font-weight:600;}
+@media (max-width:760px){.teaser{grid-template-columns:1fr;} .teaser-img{max-width:280px;}}
+
 /* ---------- Collaborate ---------- */
 .area-card{padding:24px 0; border-top:1px solid var(--hair);}
 .area-card:first-of-type{border-top:none; padding-top:4px;}
@@ -379,7 +389,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
     <input type="checkbox" id="nav-toggle" aria-label="Toggle menu">
     <label for="nav-toggle" class="burger">Menu</label>
     <ul class="tabs">
-      <li><a href="#asist2026">ASIS&amp;T 2026</a></li>
+      <li><a href="asist2026.html">ASIS&amp;T 2026</a></li>
       <li><a href="#network">Research</a></li>
       <li><a href="#publications">Work</a></li>
       <li><a href="Kumar_Sumit_CV.pdf" target="_blank" rel="noopener">CV</a></li>
@@ -405,7 +415,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
     <a href="https://orcid.org/0009-0007-6298-2133" target="_blank" rel="noopener">ORCID</a>
     <a href="mailto:aryan.sumit121@gmail.com">Email</a>
   </div>
-  <a class="news-flag" href="#asist2026"><span class="news-tag">News</span> Gave an Ignite talk, joined the Doctoral Colloquium and presented a poster at the ASIS&amp;T 2026 Annual Meeting, Bangkok &rarr;</a>
+  <a class="news-flag" href="asist2026.html"><span class="news-tag">News</span> Gave an Ignite talk, joined the Doctoral Colloquium and presented a poster at the ASIS&amp;T 2026 Annual Meeting, Bangkok &rarr;</a>
 </div>
   <p class="cover-cap">Ignite talk · METSTI Annual Symposium · ASIS&amp;T 2026, Bangkok</p>
 </header>
@@ -439,7 +449,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
 <section id="recognition" class="split">
   <h2>Milestones</h2>
   <ul class="milestones">
-    <li><span class="yr">Nov 2026</span><span><strong>ASIS&amp;T Annual Meeting, Bangkok</strong> — gave an Ignite talk on my long paper (work in progress) at the METSTI Annual Symposium (SIG-MET &amp; SIG-STI), took part in the Doctoral Colloquium, and presented poster #29 · <a href="#asist2026">photos &amp; highlights</a></span></li>
+    <li><span class="yr">Nov 2026</span><span><strong>ASIS&amp;T Annual Meeting, Bangkok</strong> — gave an Ignite talk on my long paper (work in progress) at the METSTI Annual Symposium (SIG-MET &amp; SIG-STI), took part in the Doctoral Colloquium, and presented poster #29 · <a href="asist2026.html">video, photos &amp; highlights</a></span></li>
     <li><span class="yr">2026</span><span><strong>UGC-NET JRF</strong> — 99.908 percentile, Junior Research Fellowship</span></li>
     <li><span class="yr">2026</span><span><strong>Copyright filed</strong> — Diary No. LD-25312/2026-CO, Indigenous Semantic Retrieval Gap methodology</span></li>
     <li><span class="yr">2026</span><span><strong>IFLA WLIC</strong> — abstract accepted for presentation</span></li>
@@ -449,74 +459,17 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
 
 <section id="asist2026" class="split">
   <h2>ASIS&amp;T 2026<br>Bangkok</h2>
-  <div>
-    <p class="conf-kicker">89th Annual Meeting · 6–10 November 2026 · Bangkok, Thailand</p>
-    <h3 class="conf-title">An Ignite talk, the Doctoral Colloquium and a poster</h3>
-    <p class="lede">I travelled to Bangkok for the Annual Meeting of the Association for Information Science and Technology, where I gave an Ignite talk on my work-in-progress long paper at the METSTI Annual Symposium of SIG-MET and SIG-STI, discussed my doctoral research in the Doctoral Colloquium, and presented a poster on culturally grounded retrieval for Indigenous multilingual OPACs. Five days of sessions, posters and riverside conversations with information scientists from around the world.</p>
-    <ul class="contribs">
-      <li><span class="ctype">Ignite talk · Long paper (WIP)</span><a class="ctitle" href="#ks-2026-10">Beyond publication growth: measuring semantic maturity in scholarly topics</a><span class="cwhere">Combined SIG-MET &amp; SIG-STI Symposium on informetric, scientometric, scientific and technical information research · 6 Nov.</span></li>
-      <li><span class="ctype">Doctoral Colloquium</span><a class="ctitle" href="#ks-2026-11">Design, development and evaluation of a multilingual semantic library OPAC module for Scheduled Languages of India</a><span class="cwhere">Doctoral research presented for feedback from senior researchers</span></li>
-      <li><span class="ctype">Poster #29</span><a class="ctitle" href="#ks-2026-12">Bridging representation gaps: culturally grounded retrieval in Indigenous multilingual OPAC</a><span class="cwhere">Poster session · with co-authors from Mizoram University</span></li>
-    </ul>
-    <!-- VIDEO: to replace it, upload a new file named asist2026-ignite-talk.mp4 (keep under 25 MB for GitHub). -->
-    <figure class="conf-video">
-      <p class="gallery-head">Watch the Ignite talk</p>
-      <video controls preload="none" playsinline poster="asist2026-ignite-talk-poster.jpg" width="720" height="496">
-        <source src="asist2026-ignite-talk.mp4" type="video/mp4">
-        Your browser can’t play this video. <a href="asist2026-ignite-talk.mp4">Download it instead</a>.
-      </video>
-      <figcaption>“Beyond Publication Growth: Measuring Semantic Maturity in Scholarly Topics” — Ignite talk, METSTI Annual Symposium 2026, Bangkok · 3 min 48 s</figcaption>
-    </figure>
-    <!--
-      PHOTO GALLERY — HOW TO EDIT
-      Each photo is one line: <figure> ... </figure>
-        src="asist2026-NAME.jpg"   = the photo file (it must be uploaded to the same place as index.html)
-        alt="..."                  = description for screen readers (not shown on the page)
-        <figcaption>...</figcaption> = THE CAPTION shown under the photo. Change only the words inside.
-      TO ADD A PHOTO: upload the file (e.g. asist2026-new.jpg), copy one whole <figure> ... </figure> line,
-      paste it inside the group where you want it, and change the two file names and the caption.
-      TO REMOVE A PHOTO: delete its whole <figure> ... </figure> line.
-      TO ADD A NEW GROUP: copy a <p class="gallery-head">...</p> heading and the <div class="gallery">...</div> after it.
-      Write & as &amp; inside captions.
-    -->
-    <p class="gallery-note">Click any photo to see it full size.</p>
-    <p class="gallery-head">Arriving at the meeting</p>
-    <div class="gallery">
-      <figure><a href="asist2026-badge-day.jpg" target="_blank" rel="noopener"><img src="asist2026-badge-day.jpg" alt="Kumar Sumit in a suit with his conference badge, taking a mirror selfie in a session room" loading="lazy" style="object-position:center 20%"></a><figcaption>Ready for day one</figcaption></figure>
-      <figure><a href="asist2026-badge.jpg" target="_blank" rel="noopener"><img src="asist2026-badge.jpg" alt="Hand holding a name badge reading Kumar Sumit, Mizoram University, ASIS&amp;T 2026 Bangkok" loading="lazy" style="object-position:center 50%"></a><figcaption>Badge on day one — Mizoram University, Aizawl</figcaption></figure>
-      <figure><a href="asist2026-registration-standee.jpg" target="_blank" rel="noopener"><img src="asist2026-registration-standee.jpg" alt="Kumar Sumit and a fellow attendee beside the ASIS&amp;T 2026 Bangkok yaksha standee" loading="lazy" style="object-position:center 20%"></a><figcaption>At registration, beside the meeting’s yaksha mascot</figcaption></figure>
-      <figure><a href="asist2026-yaksha-standee.jpg" target="_blank" rel="noopener"><img src="asist2026-yaksha-standee.jpg" alt="Standee of a blue Thai yaksha guardian holding an ASIS&amp;T 2026 Bangkok sign" loading="lazy" style="object-position:center 20%"></a><figcaption>The ASIS&amp;T 2026 Bangkok yaksha mascot</figcaption></figure>
-      <figure><a href="asist2026-session-roundtable.jpg" target="_blank" rel="noopener"><img src="asist2026-session-roundtable.jpg" alt="Attendees applauding around tables in a meeting room" loading="lazy" style="object-position:center 50%"></a><figcaption>A roundtable session during the meeting</figcaption></figure>
-      <figure><a href="asist2026-reception-sign.jpg" target="_blank" rel="noopener"><img src="asist2026-reception-sign.jpg" alt="Kumar Sumit and a fellow attendee standing beside a reception sign" loading="lazy" style="object-position:center 20%"></a><figcaption>At the reception entrance</figcaption></figure>
-    </div>
-    <p class="gallery-head">Poster #29 and the poster hall</p>
-    <div class="gallery">
-      <figure><a href="asist2026-poster-presenting.jpg" target="_blank" rel="noopener"><img src="asist2026-poster-presenting.jpg" alt="Kumar Sumit pointing to his poster in the poster hall" loading="lazy" style="object-position:center 20%"></a><figcaption>Presenting poster #29 in the poster hall</figcaption></figure>
-      <figure><a href="asist2026-poster-discussion.jpg" target="_blank" rel="noopener"><img src="asist2026-poster-discussion.jpg" alt="Kumar Sumit explaining his poster to an attendee" loading="lazy" style="object-position:center 20%"></a><figcaption>Talking a visitor through the poster</figcaption></figure>
-      <figure><a href="asist2026-poster-29.jpg" target="_blank" rel="noopener"><img src="asist2026-poster-29.jpg" alt="Selfie of three attendees in front of poster 29" loading="lazy" style="object-position:center 50%"></a><figcaption>At poster #29 with fellow attendees</figcaption></figure>
-      <figure><a href="asist2026-poster-hall-1.jpg" target="_blank" rel="noopener"><img src="asist2026-poster-hall-1.jpg" alt="Kumar Sumit with a fellow attendee among the poster boards" loading="lazy" style="object-position:center 20%"></a><figcaption>Conversations in the poster hall</figcaption></figure>
-      <figure><a href="asist2026-poster-hall-2.jpg" target="_blank" rel="noopener"><img src="asist2026-poster-hall-2.jpg" alt="Kumar Sumit with an attendee in the poster hall" loading="lazy" style="object-position:center 20%"></a><figcaption>More conversations between the poster boards</figcaption></figure>
-      <figure><a href="asist2026-evening-reception.jpg" target="_blank" rel="noopener"><img src="asist2026-evening-reception.jpg" alt="Selfie of three attendees holding drinks in the poster hall" loading="lazy" style="object-position:center 50%"></a><figcaption>Poster-session reception</figcaption></figure>
-    </div>
-    <p class="gallery-head">Receptions and new colleagues</p>
-    <div class="gallery">
-      <figure><a href="asist2026-reception-poster-hall.jpg" target="_blank" rel="noopener"><img src="asist2026-reception-poster-hall.jpg" alt="Selfie of four attendees holding drinks at an outdoor terrace reception" loading="lazy" style="object-position:center 50%"></a><figcaption>Welcome drinks on the terrace</figcaption></figure>
-      <figure><a href="asist2026-riverside-reception-1.jpg" target="_blank" rel="noopener"><img src="asist2026-riverside-reception-1.jpg" alt="Four attendees raising glasses at a riverside reception with the Bangkok skyline behind" loading="lazy" style="object-position:center 50%"></a><figcaption>Riverside reception at dusk</figcaption></figure>
-      <figure><a href="asist2026-riverside-reception-2.jpg" target="_blank" rel="noopener"><img src="asist2026-riverside-reception-2.jpg" alt="Selfie of four attendees at the evening reception" loading="lazy" style="object-position:center 50%"></a><figcaption>New colleagues at the riverside reception</figcaption></figure>
-      <figure><a href="asist2026-riverside-friends.jpg" target="_blank" rel="noopener"><img src="asist2026-riverside-friends.jpg" alt="Selfie of three attendees by the river with the Bangkok skyline behind" loading="lazy" style="object-position:center 50%"></a><figcaption>By the river at sunset</figcaption></figure>
-      <figure><a href="asist2026-reception-selfie-1.jpg" target="_blank" rel="noopener"><img src="asist2026-reception-selfie-1.jpg" alt="Selfie of four attendees at an outdoor reception" loading="lazy" style="object-position:center 50%"></a><figcaption>Catching up at the reception</figcaption></figure>
-      <figure><a href="asist2026-dinner-table.jpg" target="_blank" rel="noopener"><img src="asist2026-dinner-table.jpg" alt="Selfie of Kumar Sumit and a fellow attendee at a dinner table" loading="lazy" style="object-position:center 50%"></a><figcaption>Conversations over dinner</figcaption></figure>
-      <figure><a href="asist2026-night-selfie.jpg" target="_blank" rel="noopener"><img src="asist2026-night-selfie.jpg" alt="Selfie of Kumar Sumit and a fellow attendee at a night event" loading="lazy" style="object-position:center 50%"></a><figcaption>Thumbs up at the evening event</figcaption></figure>
-      <figure><a href="asist2026-red-lights-selfie.jpg" target="_blank" rel="noopener"><img src="asist2026-red-lights-selfie.jpg" alt="Selfie of three attendees in front of a red light projection" loading="lazy" style="object-position:center 50%"></a><figcaption>Under the light projections</figcaption></figure>
-    </div>
-    <p class="gallery-head">Bangkok evenings</p>
-    <div class="gallery">
-      <figure><a href="asist2026-chao-phraya-night.jpg" target="_blank" rel="noopener"><img src="asist2026-chao-phraya-night.jpg" alt="Three attendees seated by the river at night with illuminated buildings behind" loading="lazy" style="object-position:center 50%"></a><figcaption>An evening on the Chao Phraya, ICONSIAM across the water</figcaption></figure>
-      <figure><a href="asist2026-riverside-reception-3.jpg" target="_blank" rel="noopener"><img src="asist2026-riverside-reception-3.jpg" alt="Kumar Sumit and a fellow attendee by the river at night" loading="lazy" style="object-position:center 50%"></a><figcaption>By the Chao Phraya after the reception</figcaption></figure>
-      <figure><a href="asist2026-cultural-night-1.jpg" target="_blank" rel="noopener"><img src="asist2026-cultural-night-1.jpg" alt="A performer in traditional Thai dress singing in front of the ASIS&amp;T 2026 logo" loading="lazy" style="object-position:center 20%"></a><figcaption>Thai cultural night</figcaption></figure>
-      <figure><a href="asist2026-cultural-night-2.jpg" target="_blank" rel="noopener"><img src="asist2026-cultural-night-2.jpg" alt="Two performers in traditional Thai dress at a DJ table" loading="lazy" style="object-position:center 72%"></a><figcaption>Music on stage at the cultural night</figcaption></figure>
-      <figure><a href="asist2026-thai-food-1.jpg" target="_blank" rel="noopener"><img src="asist2026-thai-food-1.jpg" alt="Trays of Thai canapés on a buffet table" loading="lazy" style="object-position:center 50%"></a><figcaption>Thai canapés at the reception</figcaption></figure>
-      <figure><a href="asist2026-thai-food-2.jpg" target="_blank" rel="noopener"><img src="asist2026-thai-food-2.jpg" alt="Buffet table with platters of Thai food and sushi" loading="lazy" style="object-position:center 50%"></a><figcaption>The reception buffet</figcaption></figure>
+  <div class="teaser">
+    <a class="teaser-img" href="asist2026.html"><img src="asist2026-poster-presenting.jpg" alt="Kumar Sumit presenting poster 29 at ASIS&amp;T 2026" loading="lazy"></a>
+    <div>
+      <p class="conf-kicker">89th Annual Meeting · 6–10 Nov 2026 · Bangkok</p>
+      <h3 class="conf-title">An Ignite talk, the Doctoral Colloquium and a poster</h3>
+      <ul class="teaser-list">
+        <li><strong>Ignite talk</strong> · METSTI Annual Symposium (SIG-MET &amp; SIG-STI) — <a href="#ks-2026-10">Beyond publication growth</a></li>
+        <li><strong>Doctoral Colloquium</strong> — <a href="#ks-2026-11">Multilingual semantic OPAC module</a></li>
+        <li><strong>Poster #29</strong> — <a href="#ks-2026-12">Bridging representation gaps</a></li>
+      </ul>
+      <a class="btn btn-primary" href="asist2026.html">Video, photos &amp; highlights &rarr;</a>
     </div>
   </div>
 </section>
@@ -742,7 +695,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
       <div class="card-top"><span class="acc">KS-2026-12</span><span class="stamp done">PRESENTED</span></div>
       <div class="card-body">
         <p class="entry">Sumit, K.</p>
-        <p class="desc">Bridging representation gaps : culturally grounded retrieval in Indigenous multilingual OPAC.</p>
+        <p class="desc">Bridging representation gaps : culturally grounded retrieval in Indigenous multilingual OPACs.</p>
         <p class="note">Poster #29, ASIS&amp;T Annual Meeting 2026, Bangkok, Nov. 2026.</p>
         <p class="tracings">1. Indigenous knowledge organization. 2. Library catalogues. I. Title.</p>
       </div>
