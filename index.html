@@ -259,7 +259,29 @@ section{padding:64px 0;}
 /* ---------- News flag (intro) ---------- */
 .news-flag{display:inline-flex; align-items:baseline; gap:12px; margin-top:18px; padding:10px 16px; border:1px solid var(--indigo-soft); background:rgba(72,83,140,.05); font-family:var(--sans); font-weight:500; font-size:14px; line-height:1.45; color:var(--ink); text-decoration:none;}
 .news-flag:hover{border-color:var(--indigo); background:rgba(72,83,140,.09);}
+.news-flags{display:flex; flex-direction:column; align-items:flex-start; gap:8px; margin-top:18px;}
+.news-flags .news-flag{margin-top:0;}
 .news-tag{font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#fff; background:var(--indigo); padding:2px 7px; flex:none;}
+
+/* ---------- News section ---------- */
+.news-list{margin:0; padding:0; list-style:none;}
+.news-item{scroll-margin-top:80px; display:grid; grid-template-columns:96px minmax(0,1fr); gap:6px 24px; padding:22px 0; border-top:1px solid var(--hair);}
+.news-item:first-child{border-top-color:var(--ink); padding-top:18px;}
+.news-date{font-family:var(--mono); font-size:13px; color:var(--indigo); padding-top:3px;}
+.news-item h3{font-size:1.2rem; font-weight:600; margin-bottom:6px;}
+.news-item p{margin:0 0 8px; font-size:1rem;}
+.news-video{margin:16px 0 0; max-width:760px;}
+.yt-frame{position:relative; aspect-ratio:16/9; background:#111; border:1px solid var(--hair);}
+.yt-frame iframe{position:absolute; inset:0; width:100%; height:100%; border:0;}
+.news-video figcaption{font-family:var(--mono); font-size:11.5px; line-height:1.45; color:var(--soft); padding:8px 2px 2px;}
+.cert-row{display:grid; grid-template-columns:minmax(0,1fr) 150px; gap:28px; align-items:start;}
+.cert-meta{font-family:var(--mono); font-size:12.5px !important; color:var(--soft);}
+.cert-thumb{display:block; background:var(--panel); border:1px solid var(--hair); padding:6px; text-decoration:none;}
+.cert-thumb img{width:100%; height:auto; transition:transform .3s ease;}
+.cert-thumb:hover img{transform:scale(1.02);}
+.cert-thumb span{display:block; font-family:var(--mono); font-size:11px; color:var(--soft); text-align:center; padding-top:6px;}
+@media (prefers-reduced-motion:reduce){.cert-thumb img{transition:none;} .cert-thumb:hover img{transform:none;}}
+@media (max-width:620px){.news-item{grid-template-columns:1fr; gap:4px;} .cert-row{grid-template-columns:1fr; gap:14px;} .cert-thumb{max-width:170px;}}
 
 /* ---------- Stamp variant: presented ---------- */
 .stamp.done{color:var(--indigo);}
@@ -365,7 +387,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
 @media print{
   :root{--cat-tray:#fff; --cat-page:#fff; --page:#fff;}
   body{background:#fff;}
-  nav,.skip,.cover,.intro,.network,#about,#asist2026,#recognition,#pipeline,#collaborate,#contact,footer,.tabs-row,.pub-note,.split > h2{display:none !important;}
+  nav,.skip,.cover,.intro,.network,#news,#about,#asist2026,#recognition,#pipeline,#collaborate,#contact,footer,.tabs-row,.pub-note,.split > h2{display:none !important;}
   main,.wrap{display:block; max-width:none; padding:0;}
   .catalogue-zone{margin:0; padding:0;}
   #publications{display:block !important; padding:0; border:0;}
@@ -389,6 +411,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
     <input type="checkbox" id="nav-toggle" aria-label="Toggle menu">
     <label for="nav-toggle" class="burger">Menu</label>
     <ul class="tabs">
+      <li><a href="#news">News</a></li>
       <li><a href="asist2026.html">ASIS&amp;T 2026</a></li>
       <li><a href="#network">Research</a></li>
       <li><a href="#publications">Work</a></li>
@@ -415,13 +438,58 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
     <a href="https://orcid.org/0009-0007-6298-2133" target="_blank" rel="noopener">ORCID</a>
     <a href="mailto:aryan.sumit121@gmail.com">Email</a>
   </div>
-  <a class="news-flag" href="asist2026.html"><span class="news-tag">News</span> Gave an Ignite talk, joined the Doctoral Colloquium and presented a poster at the ASIS&amp;T 2026 Annual Meeting, Bangkok &rarr;</a>
+  <div class="news-flags">
+    <a class="news-flag" href="asist2026.html"><span class="news-tag">News</span> Gave an Ignite talk, joined the Doctoral Colloquium and presented a poster at the ASIS&amp;T 2026 Annual Meeting, Bangkok &rarr;</a>
+    <a class="news-flag" href="#news-planner"><span class="news-tag">News</span> Presented at PLANNER 2026, INFLIBNET Centre &amp; Gauhati University, Guwahati — watch the talk &rarr;</a>
+    <a class="news-flag" href="#news-copyright"><span class="news-tag">News</span> Copyright registered for the Indigenous Semantic Retrieval Gap methodology &rarr;</a>
+  </div>
 </div>
   <p class="cover-cap">Ignite talk · METSTI Annual Symposium · ASIS&amp;T 2026, Bangkok</p>
 </header>
 
 <!-- About and milestones moved above the research network; CSS/JS unchanged. -->
 <div class="wrap">
+
+<section id="news" class="split">
+  <h2>News</h2>
+  <ul class="news-list">
+    <li class="news-item" id="news-asist">
+      <span class="news-date">Nov 2026</span>
+      <div>
+        <h3>ASIS&amp;T 2026 Annual Meeting, Bangkok</h3>
+        <p>Gave an Ignite talk, joined the Doctoral Colloquium and presented a poster · <a href="asist2026.html">video, photos &amp; highlights</a></p>
+      </div>
+    </li>
+    <li class="news-item" id="news-planner">
+      <span class="news-date">Nov 2026</span>
+      <div>
+        <h3>Presented at PLANNER 2026, INFLIBNET Centre &amp; Gauhati University</h3>
+        <p>Gave an oral presentation at the 13th Convention PLANNER 2026, <em>Empowering Knowledge Ecosystems: Collaborative, Inclusive and Sustainable Libraries</em> (INFLIBNET Centre &amp; Gauhati University). The paper is published in the proceedings: <a href="#ks-2026-13">Semantic Workbench for Ethnolinguistic Traversal and Access</a> · <a href="https://doi.org/10.68035/1944/2604" target="_blank" rel="noopener">DOI 10.68035/1944/2604</a></p>
+        <figure class="news-video">
+          <div class="yt-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/rPaR1HSrzOI?rel=0" title="Kumar Sumit at PLANNER 2026, Guwahati" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <figcaption>PLANNER 2026 · Guwahati · <a href="https://youtu.be/rPaR1HSrzOI" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
+        </figure>
+      </div>
+    </li>
+    <li class="news-item" id="news-copyright">
+      <span class="news-date">Nov 2026</span>
+      <div class="cert-row">
+        <div>
+          <h3>Copyright registered</h3>
+          <p>Copyright registered with the Copyright Office, Government of India, for <em>Indigenous semantic retrieval gap: a methodology for multilingual semantic retrieval in low resource multilingual library environments</em>, an original methodology incorporating the ISRG, CGVB and Control-Query Reversal frameworks.</p>
+          <p class="cert-meta">Certificate No. LD-20260203538 · Registered 27 Nov 2026 · Application LD-25312/2026-CO</p>
+          <p>See the <a href="#proj-isrg">ISRG project</a> · <a href="copyright-certificate.pdf" target="_blank" rel="noopener">View certificate (PDF)</a></p>
+        </div>
+        <a class="cert-thumb" href="copyright-certificate.pdf" target="_blank" rel="noopener">
+          <img src="copyright-certificate.jpg" alt="Copyright certificate LD-20260203538, Copyright Office, Government of India" width="900" height="1482" loading="lazy">
+          <span>View certificate</span>
+        </a>
+      </div>
+    </li>
+  </ul>
+</section>
 
 <section id="about" class="split">
   <h2>About</h2>
@@ -451,9 +519,9 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
   <ul class="milestones">
     <li><span class="yr">Nov 2026</span><span><strong>ASIS&amp;T Annual Meeting, Bangkok</strong> — gave an Ignite talk on my long paper (work in progress) at the METSTI Annual Symposium (SIG-MET &amp; SIG-STI), took part in the Doctoral Colloquium, and presented poster #29 · <a href="asist2026.html">video, photos &amp; highlights</a></span></li>
     <li><span class="yr">2026</span><span><strong>UGC-NET JRF</strong> — 99.908 percentile, Junior Research Fellowship</span></li>
-    <li><span class="yr">2026</span><span><strong>Copyright filed</strong> — Diary No. LD-25312/2026-CO, Indigenous Semantic Retrieval Gap methodology</span></li>
+    <li><span class="yr">Nov 2026</span><span><strong>Copyright registered</strong> — Indigenous Semantic Retrieval Gap methodology, Copyright Office, Government of India · Certificate No. LD-20260203538 · <a href="copyright-certificate.pdf" target="_blank" rel="noopener">certificate</a></span></li>
+    <li><span class="yr">2026</span><span><strong>PLANNER 2026</strong> — oral presentation, INFLIBNET Centre &amp; Gauhati University; paper published in the proceedings · <a href="#ks-2026-13">Semantic Workbench</a></span></li>
     <li><span class="yr">2026</span><span><strong>IFLA WLIC</strong> — abstract accepted for presentation</span></li>
-    <li><span class="yr">2026</span><span><strong>PLANNER</strong> — accepted for oral presentation, INFLIBNET Centre &amp; Gauhati University</span></li>
   </ul>
 </section>
 
@@ -551,10 +619,10 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
   <div class="tabs-row" role="group" aria-label="Filter publications">
     <button type="button" class="tab" data-kind="all" aria-pressed="true">All<span class="n">13</span></button>
     <button type="button" class="tab" data-kind="article" aria-pressed="false">Articles<span class="n">3</span></button>
-    <button type="button" class="tab" data-kind="proceedings" aria-pressed="false">Proceedings<span class="n">4</span></button>
+    <button type="button" class="tab" data-kind="proceedings" aria-pressed="false">Proceedings<span class="n">5</span></button>
     <button type="button" class="tab" data-kind="preprint" aria-pressed="false">Preprints<span class="n">1</span></button>
     <button type="button" class="tab" data-kind="presented" aria-pressed="false">Presented<span class="n">3</span></button>
-    <button type="button" class="tab" data-kind="accepted" aria-pressed="false">Accepted<span class="n">2</span></button>
+    <button type="button" class="tab" data-kind="accepted" aria-pressed="false">Accepted<span class="n">1</span></button>
   </div>
   <p class="sr-only" id="pub-count" aria-live="polite"></p>
 
@@ -701,13 +769,13 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
       </div>
     </div></article>
 
-    <article class="card-wrap" data-kind="accepted" id="ks-2026-13"><div class="card">
-      <div class="card-top"><span class="acc">KS-2026-13</span><span class="stamp">ACCEPTED</span></div>
+    <article class="card-wrap" data-kind="proceedings" id="ks-2026-13"><div class="card">
+      <div class="card-top"><span class="acc">KS-2026-13</span></div>
       <div class="card-body">
         <p class="entry">Sumit, K.</p>
-        <p class="desc">Semantic Workbench for Ethnolinguistic Traversal and Access : supporting cross-community discovery across libraries in Northeast India.</p>
-        <p class="note"><span class="full">Accepted for oral presentation, PLANNER 2026, INFLIBNET Centre &amp; Gauhati University, Guwahati, Assam.</span><span class="brief">Accepted for oral presentation, PLANNER 2026, Guwahati.</span></p>
-        <p class="tracings">1. Ontologies. 2. Digital libraries—Northeast India. I. Title.</p>
+        <p class="desc"><a href="https://doi.org/10.68035/1944/2604" target="_blank" rel="noopener">Semantic Workbench for Ethnolinguistic Traversal and Access : supporting cross-community discovery across libraries in Northeast India</a><span class="opt"> / K. Sumit, M. K. Singh, P. Buragohain.</span> — Guwahati, Nov. 2026.</p>
+        <p class="note"><span class="full">In: 13th Convention PLANNER 2026 : Empowering knowledge ecosystems. DOI 10.68035/1944/2604</span><span class="brief">In: PLANNER 2026. DOI 10.68035/1944/2604</span></p>
+        <p class="tracings">1. Ontologies. 2. Digital libraries—Northeast India. I. Singh, M. K. II. Buragohain, P. III. Title.</p>
       </div>
     </div></article>
 
@@ -773,7 +841,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
       <dl class="proj-dl">
         <div><dt>Research problem</dt><dd>Retrieval quality for multilingual, low-resource library collections</dd></div>
         <div><dt>Method</dt><dd>Semantic retrieval methodology development</dd></div>
-        <div><dt>Outcome</dt><dd>Basis for filed copyright methodology and IFLA WLIC 2026 submission</dd></div>
+        <div><dt>Outcome</dt><dd>Basis for copyright-registered methodology and IFLA WLIC 2026 submission</dd></div>
       </dl>
       <a class="proj-link" href="https://github.com/Library-sssm/ISRG" target="_blank" rel="noopener">View code</a>
     </div>
@@ -854,7 +922,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
     <div class="contrib"><h3>Computational research</h3><p>Python, NLP, embeddings, semantic retrieval, retrieval-augmented generation, and topic modelling.</p></div>
     <div class="contrib"><h3>Research methods</h3><p>Bibliometrics, scientometrics, citation analysis, and statistical analysis (SPSS, R, VOSviewer).</p></div>
     <div class="contrib"><h3>Domain expertise</h3><p>Library and information science, digital libraries, knowledge organization, and scholarly communication.</p></div>
-    <div class="contrib"><h3>Research outputs</h3><p>Peer-reviewed publications, international conference contributions, open-source repositories, and a filed methodology.</p></div>
+    <div class="contrib"><h3>Research outputs</h3><p>Peer-reviewed publications, international conference contributions, open-source repositories, and a copyright-registered methodology.</p></div>
   </div>
 
   <div class="cta-row">
