@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://kumarsumitbhu.github.io/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://kumarsumitbhu.github.io/portrait_final.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kumarsumitbhu.github.io/asist2026-metsti-talk.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kumarsumitbhu.github.io/asist2026-poster-presenting.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kumarsumitbhu.github.io/asist2026.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://kumarsumitbhu.github.io/asist2026-kumar-sumit-poster-session.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kumarsumitbhu.github.io/asist2026-kumar-sumit-explaining-poster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kumarsumitbhu.github.io/asist2026-poster-presenting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kumarsumitbhu.github.io/asist2026-poster-discussion.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kumarsumitbhu.github.io/asist2026-badge-day.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kumarsumitbhu.github.io/asist2026-badge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kumarsumitbhu.github.io/asist2026-ignite-talk-poster.jpg</image:loc></image:image>
+  </url>
+</urlset>
