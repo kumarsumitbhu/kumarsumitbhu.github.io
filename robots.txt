@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /asist2026-gala-dinner.jpg
 Allow: /
 
 Sitemap: https://kumarsumitbhu.github.io/sitemap.xml
