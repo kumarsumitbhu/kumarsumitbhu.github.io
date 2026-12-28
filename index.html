@@ -273,7 +273,7 @@ section{padding:64px 0;}
 .proj-dl{display:grid; grid-template-columns:repeat(3,1fr); gap:6px 22px; margin:0;}
 .proj-dl dt{font-family:var(--mono); font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--indigo);}
 .proj-dl dd{margin:0; font-size:.95rem; line-height:1.45; color:var(--soft);}
-.proj-link{font-family:var(--sans); font-weight:600; font-size:13px; white-space:nowrap;}
+.proj-link{font-family:var(--sans); font-weight:600; font-size:13px; white-space:nowrap; color:var(--faint);}
 
 /* ---------- Work in progress list ---------- */
 .pipe-list{margin:8px 0 0; padding:0; list-style:none; counter-reset:pipe;}
@@ -908,8 +908,8 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
 
 
 <section id="projects" class="split">
-  <h2>Projects &amp; code</h2>
-  <p>Code and prototypes, all on <a href="https://github.com/aryansumit121-ctrl" target="_blank" rel="noopener">GitHub</a>.</p>
+  <h2>Projects</h2>
+  <p>The code for these projects is not public yet, as the research is still under way. If you would like to know more or see a demonstration, please <a href="mailto:aryan.sumit121@gmail.com">contact me</a>.</p>
   <div class="proj-list">
     <div class="proj" id="proj-isrg">
       <div class="proj-name">Indigenous Semantic Retrieval Gap</div>
@@ -918,7 +918,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
         <div><dt>Method</dt><dd>Semantic retrieval methodology development</dd></div>
         <div><dt>Outcome</dt><dd>Basis for copyright-registered methodology and IFLA WLIC 2026 submission</dd></div>
       </dl>
-      <a class="proj-link" href="https://github.com/Library-sssm/ISRG" target="_blank" rel="noopener">View code</a>
+      <span class="proj-link">Not yet public</span>
     </div>
     <div class="proj" id="proj-rag">
       <div class="proj-name">Library question answering</div>
@@ -927,7 +927,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
         <div><dt>Method</dt><dd>Retrieval-augmented generation pipeline</dd></div>
         <div><dt>Outcome</dt><dd>Working RAG pipeline for library/document discovery</dd></div>
       </dl>
-      <a class="proj-link" href="https://github.com/Library-sssm/RAG_final" target="_blank" rel="noopener">View code</a>
+      <span class="proj-link">Not yet public</span>
     </div>
     <div class="proj" id="proj-workbench">
       <div class="proj-name">Semantic search workbench</div>
@@ -936,7 +936,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
         <div><dt>Method</dt><dd>Experimentation workbench for embedding/model comparisons</dd></div>
         <div><dt>Outcome</dt><dd>Reusable experimentation environment</dd></div>
       </dl>
-      <a class="proj-link" href="https://github.com/Library-sssm/semanticwork_workbench" target="_blank" rel="noopener">View code</a>
+      <span class="proj-link">Not yet public</span>
     </div>
     <div class="proj" id="proj-ontology">
       <div class="proj-name">Cultural ontology</div>
@@ -945,7 +945,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
         <div><dt>Method</dt><dd>Ontology design</dd></div>
         <div><dt>Outcome</dt><dd>Knowledge-organization schema components</dd></div>
       </dl>
-      <a class="proj-link" href="https://github.com/Library-sssm/ontology" target="_blank" rel="noopener">View code</a>
+      <span class="proj-link">Not yet public</span>
     </div>
     <div class="proj" id="proj-lda">
       <div class="proj-name">Topic modelling</div>
@@ -954,7 +954,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
         <div><dt>Method</dt><dd>Latent Dirichlet Allocation</dd></div>
         <div><dt>Outcome</dt><dd>Topic models used across several published bibliometric studies</dd></div>
       </dl>
-      <a class="proj-link" href="https://github.com/aryansumit121-ctrl/lda-topicmodeling" target="_blank" rel="noopener">View code</a>
+      <span class="proj-link">Not yet public</span>
     </div>
     <div class="proj" id="proj-sentiment">
       <div class="proj-name">Sentiment analysis</div>
@@ -963,7 +963,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
         <div><dt>Method</dt><dd>Sentiment analysis pipeline</dd></div>
         <div><dt>Outcome</dt><dd>Applied in scientometric and discourse research, incl. health crisis research study</dd></div>
       </dl>
-      <a class="proj-link" href="https://github.com/aryansumit121-ctrl/sentiment_analyser" target="_blank" rel="noopener">View code</a>
+      <span class="proj-link">Not yet public</span>
     </div>
   </div>
 </section>
@@ -997,7 +997,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
     <div class="contrib"><h3>Computational research</h3><p>Python, NLP, embeddings, semantic retrieval, retrieval-augmented generation, and topic modelling.</p></div>
     <div class="contrib"><h3>Research methods</h3><p>Bibliometrics, scientometrics, citation analysis, and statistical analysis (SPSS, R, VOSviewer).</p></div>
     <div class="contrib"><h3>Domain expertise</h3><p>Library and information science, digital libraries, knowledge organization, and scholarly communication.</p></div>
-    <div class="contrib"><h3>Research outputs</h3><p>Peer-reviewed publications, international conference contributions, open-source repositories, and a copyright-registered methodology.</p></div>
+    <div class="contrib"><h3>Research outputs</h3><p>Peer-reviewed publications, international conference contributions, and a copyright-registered methodology.</p></div>
   </div>
 
   <div class="cta-row">
@@ -1222,7 +1222,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
       '<h2>' + A.label + '</h2>' +
       '<p class="desc">' + A.desc + '</p>' +
       '<div class="panel-group"><h3>Selected work</h3><ul class="panel-list">' + workHtml + '</ul></div>' +
-      '<div class="panel-group"><h3>Related code</h3><ul class="panel-list">' + codeHtml + '</ul></div>';
+      '<div class="panel-group"><h3>Related projects</h3><ul class="panel-list">' + codeHtml + '</ul></div>';
   }
 
   if (overviewBtn) overviewBtn.addEventListener('click', renderOverview);
