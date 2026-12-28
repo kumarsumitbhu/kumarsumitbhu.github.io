@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kumar Sumit, Mizoram University | PhD Researcher, Library &amp; Information Science</title>
-<meta name="description" content="Official website of Kumar Sumit, PhD researcher and Junior Research Fellow in Library and Information Science, Mizoram University, Aizawl. Semantic retrieval, AI, publications and ASIS&amp;T 2026 photos.">
+<meta name="description" content="Kumar Sumit, PhD research scholar and Junior Research Fellow at Mizoram University, studies how libraries and AI systems find, name and remember the knowledge of low-resource language communities.">
 <link rel="canonical" href="https://kumarsumitbhu.github.io/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Kumar Sumit, Mizoram University | PhD Researcher, Library &amp; Information Science">
-<meta property="og:description" content="Official website of Kumar Sumit, PhD researcher and Junior Research Fellow in Library and Information Science, Mizoram University, Aizawl. Semantic retrieval, AI, publications and ASIS&amp;T 2026 photos.">
+<meta property="og:description" content="Kumar Sumit, PhD research scholar and Junior Research Fellow at Mizoram University, studies how libraries and AI systems find, name and remember the knowledge of low-resource language communities.">
 <meta property="og:url" content="https://kumarsumitbhu.github.io/">
 <meta property="og:image" content="https://kumarsumitbhu.github.io/asist2026-metsti-talk.jpg">
 <meta property="og:image:width" content="1086">
@@ -60,6 +60,9 @@
     "name": "Banaras Hindu University"
    },
    "knowsAbout": [
+    "Multilingual information retrieval",
+    "Indigenous knowledge organization",
+    "AI governance",
     "Semantic retrieval",
     "Knowledge organization",
     "Multilingual information access",
@@ -272,7 +275,7 @@ section{padding:64px 0;}
 .proj-dl dd{margin:0; font-size:.95rem; line-height:1.45; color:var(--soft);}
 .proj-link{font-family:var(--sans); font-weight:600; font-size:13px; white-space:nowrap;}
 
-/* ---------- Pipeline: manuscripts under review ---------- */
+/* ---------- Work in progress list ---------- */
 .pipe-list{margin:8px 0 0; padding:0; list-style:none; counter-reset:pipe;}
 .pipe{display:grid; grid-template-columns:36px minmax(0,1fr) auto; gap:4px 24px; padding:18px 0; border-top:1px solid var(--hair); counter-increment:pipe; scroll-margin-top:100px;}
 .pipe:first-child{border-top-color:var(--ink);}
@@ -459,7 +462,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
 @media print{
   :root{--cat-tray:#fff; --cat-page:#fff; --page:#fff;}
   body{background:#fff;}
-  nav,.skip,.cover,.intro,.network,#news,#about,#asist2026,#recognition,#pipeline,#collaborate,#contact,footer,.tabs-row,.pub-note,.split > h2{display:none !important;}
+  nav,.skip,.cover,.intro,.network,#news,#about,#asist2026,#recognition,#progress,#collaborate,#contact,footer,.tabs-row,.pub-note,.split > h2{display:none !important;}
   main,.wrap{display:block; max-width:none; padding:0;}
   .catalogue-zone{margin:0; padding:0;}
   #publications{display:block !important; padding:0; border:0;}
@@ -471,6 +474,11 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
   .card::after{box-shadow:inset 0 0 0 .25mm #888;}
   a{text-decoration:none;}
 }
+.sel{padding:20px 0 22px; border-top:1px solid var(--hair);}
+.sel:first-of-type{border-top-color:var(--ink);}
+.sel h3{margin:0 0 6px;}
+.sel p{margin:0 0 8px; max-width:62ch;}
+.sel .sel-links{font-family:var(--mono); font-size:13px; margin:0;}
 </style>
 </head>
 <body>
@@ -483,6 +491,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
     <input type="checkbox" id="nav-toggle" aria-label="Toggle menu">
     <label for="nav-toggle" class="burger">Menu</label>
     <ul class="tabs">
+      <li><a href="#about">About</a></li>
       <li><a href="#news">News</a></li>
       <li><a href="asist2026.html">ASIS&amp;T 2026</a></li>
       <li><a href="#network">Research</a></li>
@@ -500,9 +509,9 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
   <img class="cover-img" src="asist2026-metsti-talk.jpg" alt="Kumar Sumit of Mizoram University giving an Ignite talk at the METSTI Annual Symposium, ASIS&amp;T 2026, Bangkok" width="1086" height="782">
   <div class="cover-shade" aria-hidden="true"></div>
   <div class="wrap intro cover-text">
-  <p class="intro-kicker">PhD researcher · Mizoram University</p>
+  <p class="intro-kicker">PhD research scholar · UGC-JRF · Mizoram University</p>
   <h1>Kumar Sumit</h1>
-  <p class="role">AI &middot; Semantic Retrieval &middot; Knowledge Organization</p>
+  <p class="role">Multilingual bibliographic information retrieval &middot; Indigenous knowledge &middot; AI governance</p>
   <div class="intro-links">
     <a href="https://www.researchgate.net/profile/Kumar-Sumit-6" target="_blank" rel="noopener">ResearchGate</a>
     <a href="https://scholar.google.com/citations?user=8TjJp0sAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
@@ -511,69 +520,30 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
     <a href="mailto:aryan.sumit121@gmail.com">Email</a>
   </div>
   <div class="news-flags">
-    <a class="news-flag" href="asist2026.html"><span class="news-tag">News</span> Gave an Ignite talk, joined the Doctoral Colloquium and presented a poster at the ASIS&amp;T 2026 Annual Meeting, Bangkok &rarr;</a>
-    <a class="news-flag" href="#news-planner"><span class="news-tag">News</span> Presented at PLANNER 2026, INFLIBNET Centre &amp; Gauhati University, Guwahati — watch the talk &rarr;</a>
+    <a class="news-flag" href="asist2026.html"><span class="news-tag">News</span> Ignite talk, Doctoral Colloquium and poster at ASIS&amp;T 2026, Bangkok &rarr;</a>
+    <a class="news-flag" href="#news-planner"><span class="news-tag">News</span> Semantic Workbench presented at PLANNER 2026, Guwahati &rarr;</a>
     <a class="news-flag" href="#news-copyright"><span class="news-tag">News</span> Copyright registered for the Indigenous Semantic Retrieval Gap methodology &rarr;</a>
   </div>
 </div>
   <p class="cover-cap">Ignite talk · METSTI Annual Symposium · ASIS&amp;T 2026, Bangkok</p>
 </header>
 
-<!-- About and milestones moved above the research network; CSS/JS unchanged. -->
 <div class="wrap">
-
-<section id="news" class="split">
-  <h2>News</h2>
-  <ul class="news-list">
-    <li class="news-item" id="news-asist">
-      <span class="news-date">Nov 2026</span>
-      <div>
-        <h3>ASIS&amp;T 2026 Annual Meeting, Bangkok</h3>
-        <p>Gave an Ignite talk, joined the Doctoral Colloquium and presented a poster · <a href="asist2026.html">video, photos &amp; highlights</a></p>
-      </div>
-    </li>
-    <li class="news-item" id="news-planner">
-      <span class="news-date">Nov 2026</span>
-      <div>
-        <h3>Presented at PLANNER 2026, INFLIBNET Centre &amp; Gauhati University</h3>
-        <p>Gave an oral presentation at the 13th Convention PLANNER 2026, <em>Empowering Knowledge Ecosystems: Collaborative, Inclusive and Sustainable Libraries</em> (INFLIBNET Centre &amp; Gauhati University). The paper is published in the proceedings: <a href="#ks-2026-13">Semantic Workbench for Ethnolinguistic Traversal and Access</a> · <a href="https://doi.org/10.68035/1944/2604" target="_blank" rel="noopener">DOI 10.68035/1944/2604</a></p>
-        <figure class="news-video">
-          <div class="yt-frame">
-            <iframe src="https://www.youtube-nocookie.com/embed/rPaR1HSrzOI?rel=0" title="Kumar Sumit at PLANNER 2026, Guwahati" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-          </div>
-          <figcaption>PLANNER 2026 · Guwahati · <a href="https://youtu.be/rPaR1HSrzOI" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
-        </figure>
-      </div>
-    </li>
-    <li class="news-item" id="news-copyright">
-      <span class="news-date">Nov 2026</span>
-      <div class="cert-row">
-        <div>
-          <h3>Copyright registered</h3>
-          <p>Copyright registered with the Copyright Office, Government of India, for <em>Indigenous semantic retrieval gap: a methodology for multilingual semantic retrieval in low resource multilingual library environments</em>, an original methodology incorporating the ISRG, CGVB and Control-Query Reversal frameworks.</p>
-          <p class="cert-meta">Certificate No. LD-20260203538 · Registered 27 Nov 2026 · Application LD-25312/2026-CO</p>
-          <p>See the <a href="#proj-isrg">ISRG project</a> · <a href="copyright-certificate.pdf" target="_blank" rel="noopener">View certificate (PDF)</a></p>
-        </div>
-        <a class="cert-thumb" href="copyright-certificate.pdf" target="_blank" rel="noopener">
-          <img src="copyright-certificate.jpg" alt="Copyright certificate LD-20260203538, Copyright Office, Government of India" width="900" height="1482" loading="lazy">
-          <span>View certificate</span>
-        </a>
-      </div>
-    </li>
-  </ul>
-</section>
 
 <section id="about" class="split">
   <h2>About</h2>
   <div class="about-grid">
     <div>
       <p class="lede">
-        I develop computational approaches for representing, retrieving, organizing, and evaluating
-        scholarly and cultural knowledge, with particular interests in semantic search, multilingual
-        information access, and scholarly communication. I'm Kumar Sumit, a PhD researcher in the
-        Department of Library and Information Science at Mizoram University.
+        I study how the knowledge of low-resource language communities is found, lost and
+        remembered in libraries and AI systems. It began with a search for &ldquo;Mizo
+        religion&rdquo; in my university library catalogue, which found nothing. The books were
+        there, under the community&rsquo;s own word: <em>Sakhua</em>.
       </p>
+      <p>I work on search that connects a reader&rsquo;s words with a community&rsquo;s words.</p>
+      <p>This work has led me to a wider question. When AI becomes a keeper of a people&rsquo;s memory, who has the say over it? And if that AI has a mind, or people believe it does, who may correct what it remembers?</p>
       <ul class="timeline">
+        <li><span class="yr">2026</span><span class="what"><strong>UGC-NET Junior Research Fellowship</strong><span>99.908 percentile</span></span></li>
         <li><span class="yr">2025 —</span><span class="what"><strong>Ph.D., Library and Information Science</strong><span>Mizoram University · in progress</span></span></li>
         <li><span class="yr">2023–25</span><span class="what"><strong>MLISc</strong><span>Banaras Hindu University · 77%</span></span></li>
         <li><span class="yr">2015–18</span><span class="what"><strong>B.A., Geography</strong><span>Banaras Hindu University · 72.5%</span></span></li>
@@ -586,15 +556,49 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
   </div>
 </section>
 
-<section id="recognition" class="split">
-  <h2>Milestones</h2>
-  <ul class="milestones">
-    <li><span class="yr">Nov 2026</span><span><strong>ASIS&amp;T Annual Meeting, Bangkok</strong> — gave an Ignite talk on my long paper (work in progress) at the METSTI Annual Symposium (SIG-MET &amp; SIG-STI), took part in the Doctoral Colloquium, and presented poster #29 · <a href="asist2026.html">video, photos &amp; highlights</a></span></li>
-    <li><span class="yr">2026</span><span><strong>UGC-NET JRF</strong> — 99.908 percentile, Junior Research Fellowship</span></li>
-    <li><span class="yr">Nov 2026</span><span><strong>Copyright registered</strong> — Indigenous Semantic Retrieval Gap methodology, Copyright Office, Government of India · Certificate No. LD-20260203538 · <a href="copyright-certificate.pdf" target="_blank" rel="noopener">certificate</a></span></li>
-    <li><span class="yr">2026</span><span><strong>PLANNER 2026</strong> — oral presentation, INFLIBNET Centre &amp; Gauhati University; paper published in the proceedings · <a href="#ks-2026-13">Semantic Workbench</a></span></li>
-    <li><span class="yr">2026</span><span><strong>IFLA WLIC</strong> — abstract accepted for presentation</span></li>
-  </ul>
+<section id="selected" class="split">
+  <h2>Selected work</h2>
+  <div>
+    <div class="sel">
+      <h3>The Indigenous Semantic Retrieval Gap</h3>
+      <p>The gap between the words people search with and the words in a catalogue&rsquo;s records. My method tests when AI search helps to close it, and when plain keyword search does better.</p>
+      <p class="sel-links"><a href="copyright-certificate.pdf" target="_blank" rel="noopener">Copyright certificate</a> · <a href="#ks-2026-12">Poster, ASIS&amp;T 2026</a></p>
+    </div>
+    <div class="sel">
+      <h3>Semantic Workbench</h3>
+      <p>A prototype that links related ideas across four communities of Northeast India, such as <em>Bathou</em> in Bodo and <em>Sakhua</em> in Mizo, without forcing them into one English term. Native speakers validated the links.</p>
+      <p class="sel-links"><a href="https://doi.org/10.68035/1944/2604" target="_blank" rel="noopener">Paper</a> · <a href="https://youtu.be/rPaR1HSrzOI" target="_blank" rel="noopener">Talk</a></p>
+    </div>
+    <div class="sel">
+      <h3>AI governance</h3>
+      <p>Two journal articles on how AI is governed: one on AI policies in scholarly publishing, the other on India&rsquo;s official AI policy documents.</p>
+      <p class="sel-links"><a href="https://doi.org/10.56042/alis.v73i2.31022" target="_blank" rel="noopener">Scholarly publishing</a> · <a href="https://www.researchgate.net/publication/413926823" target="_blank" rel="noopener">Indian policy</a></p>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section id="progress" class="split">
+  <h2>Work in progress</h2>
+  <ol class="pipe-list">
+    <li class="pipe" id="wip-01">
+      <div class="pipe-title"><strong>A benchmark for low-resource languages of Northeast India</strong></div>
+      <div class="pipe-venue">For bibliographic information retrieval: a way to measure how well library search works for readers who use these languages.</div>
+      <span class="pipe-status">Building</span>
+    </li>
+    <li class="pipe" id="wip-02">
+      <div class="pipe-title"><strong>A cultural ontology</strong></div>
+      <div class="pipe-venue">Links related ideas across communities of Northeast India while keeping each community&rsquo;s own words. The <a href="https://doi.org/10.68035/1944/2604" target="_blank" rel="noopener">prototype is published</a>; its search performance is being evaluated.</div>
+      <span class="pipe-status">Evaluating</span>
+    </li>
+    <li class="pipe" id="wip-03">
+      <div class="pipe-title"><strong>A semantic OPAC for the 22 Scheduled Languages of India</strong></div>
+      <div class="pipe-venue">My PhD project: a library catalogue that searches by meaning across languages.</div>
+      <span class="pipe-status">PhD</span>
+    </li>
+  </ol>
 </section>
 
 <section id="asist2026" class="split">
@@ -612,6 +616,47 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
       <a class="btn btn-primary" href="asist2026.html">Video, photos &amp; highlights &rarr;</a>
     </div>
   </div>
+</section>
+
+<section id="news" class="split">
+  <h2>News</h2>
+  <ul class="news-list">
+    <li class="news-item" id="news-planner">
+      <span class="news-date">Nov 2026</span>
+      <div>
+        <h3>Presented at PLANNER 2026, INFLIBNET Centre &amp; Gauhati University</h3>
+        <p>Presented the Semantic Workbench. The paper is in the proceedings: <a href="https://doi.org/10.68035/1944/2604" target="_blank" rel="noopener">DOI 10.68035/1944/2604</a></p>
+        <figure class="news-video">
+          <div class="yt-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/rPaR1HSrzOI?rel=0" title="Kumar Sumit at PLANNER 2026, Guwahati" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <figcaption>PLANNER 2026 · Guwahati · <a href="https://youtu.be/rPaR1HSrzOI" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
+        </figure>
+      </div>
+    </li>
+    <li class="news-item" id="news-copyright">
+      <span class="news-date">Nov 2026</span>
+      <div class="cert-row">
+        <div>
+          <h3>Copyright registered</h3>
+          <p>Registered with the Copyright Office, Government of India, for <em>Indigenous semantic retrieval gap: a methodology for multilingual semantic retrieval in low resource multilingual library environments</em>, an original methodology incorporating the ISRG, CGVB and Control-Query Reversal frameworks.</p>
+          <p class="cert-meta">Certificate No. LD-20260203538 · Registered 27 Nov 2026 · Application LD-25312/2026-CO</p>
+          <p>See the <a href="#proj-isrg">ISRG project</a> · <a href="copyright-certificate.pdf" target="_blank" rel="noopener">View certificate (PDF)</a></p>
+        </div>
+        <a class="cert-thumb" href="copyright-certificate.pdf" target="_blank" rel="noopener">
+          <img src="copyright-certificate.jpg" alt="Copyright certificate LD-20260203538, Copyright Office, Government of India" width="900" height="1482" loading="lazy">
+          <span>View certificate</span>
+        </a>
+      </div>
+    </li>
+    <li class="news-item" id="news-ifla">
+      <span class="news-date">2026</span>
+      <div>
+        <h3>Accepted at the IFLA World Library and Information Congress 2026</h3>
+        <p><a href="#ks-2026-08">Is semantic retrieval enough? Indigenous Semantic Retrieval Gap in multilingual low-resource library environments</a>. Accepted for presentation; I could not attend because of a lack of travel funding.</p>
+      </div>
+    </li>
+  </ul>
 </section>
 </div>
 
@@ -796,7 +841,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
       <div class="card-body">
         <p class="entry">Sumit, K.</p>
         <p class="desc">Is semantic retrieval enough? Indigenous Semantic Retrieval Gap in multilingual low-resource library environments.</p>
-        <p class="note"><span class="full">Accepted for presentation, IFLA World Library and Information Congress (WLIC) 2026.</span><span class="brief">Accepted for presentation, IFLA WLIC 2026.</span></p>
+        <p class="note"><span class="full">Accepted, IFLA World Library and Information Congress (WLIC) 2026. Not presented: no travel funding.</span><span class="brief">Accepted, IFLA WLIC 2026. Not presented.</span></p>
         <p class="tracings">1. Semantic search. 2. Indigenous knowledge organization. 3. Multilingual information retrieval. I. Title.</p>
       </div>
     </div></article>
@@ -835,7 +880,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
       <div class="card-top"><span class="acc">KS-2026-12</span><span class="stamp done">PRESENTED</span></div>
       <div class="card-body">
         <p class="entry">Sumit, K.</p>
-        <p class="desc">Bridging representation gaps : culturally grounded retrieval in Indigenous multilingual OPACs.</p>
+        <p class="desc">Bridging representation gaps : culturally grounded retrieval in Indigenous multilingual OPACs<span class="opt"> / K. Sumit, M. K. Singh, S. Mondal</span>.</p>
         <p class="note">Poster #29, ASIS&amp;T Annual Meeting 2026, Bangkok, Nov. 2026.</p>
         <p class="tracings">1. Indigenous knowledge organization. 2. Library catalogues. I. Title.</p>
       </div>
@@ -845,9 +890,9 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
       <div class="card-top"><span class="acc">KS-2026-13</span></div>
       <div class="card-body">
         <p class="entry">Sumit, K.</p>
-        <p class="desc"><a href="https://doi.org/10.68035/1944/2604" target="_blank" rel="noopener">Semantic Workbench for Ethnolinguistic Traversal and Access : supporting cross-community discovery across libraries in Northeast India</a><span class="opt"> / K. Sumit, M. K. Singh, P. Buragohain.</span> — Guwahati, Nov. 2026.</p>
+        <p class="desc"><a href="https://doi.org/10.68035/1944/2604" target="_blank" rel="noopener">Semantic Workbench for Ethnolinguistic Traversal and Access : supporting cross-community discovery across libraries in Northeast India</a><span class="opt"> / K. Sumit, S. Mondal, S. Gangawat, M. K. Singh, P. Buragohain.</span> — Guwahati, Nov. 2026.</p>
         <p class="note"><span class="full">In: 13th Convention PLANNER 2026 : Empowering knowledge ecosystems. DOI 10.68035/1944/2604</span><span class="brief">In: PLANNER 2026. DOI 10.68035/1944/2604</span></p>
-        <p class="tracings">1. Ontologies. 2. Digital libraries—Northeast India. I. Singh, M. K. II. Buragohain, P. III. Title.</p>
+        <p class="tracings">1. Ontologies. 2. Digital libraries—Northeast India. I. Mondal, S. II. Gangawat, S. III. Singh, M. K. IV. Buragohain, P. V. Title.</p>
       </div>
     </div></article>
 
@@ -861,55 +906,13 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
   </div>
 </section>
 
-<section id="pipeline" class="split">
-  <h2>In the pipeline</h2>
-  <p>Manuscripts currently under peer review.</p>
-  <ol class="pipe-list">
-    <li class="pipe" id="pipe-01">
-      <div class="pipe-title">Does conceptual centrality pay off in citations everywhere? Topic-dependent evidence from library and information science</div>
-      <div class="pipe-auth">K. Sumit, M. K. Singh</div>
-      <div class="pipe-venue"><em>Scientometrics</em> · Springer</div>
-      <span class="pipe-status">Under review</span>
-    </li>
-    <li class="pipe" id="pipe-02">
-      <div class="pipe-title">Beyond semantic similarity: bridging the Indigenous retrieval gap in multilingual digital libraries</div>
-      <div class="pipe-auth">K. Sumit, S. Mondal, S. Gangawat, M. K. Singh</div>
-      <div class="pipe-venue"><em>Journal of Information Science</em> · SAGE</div>
-      <span class="pipe-status">Under review</span>
-    </li>
-    <li class="pipe" id="pipe-03">
-      <div class="pipe-title">When meaning is not in the metadata: representational divergence in library discovery for a low-resource language</div>
-      <div class="pipe-auth">K. Sumit, M. K. Singh</div>
-      <div class="pipe-venue"><em>Library Hi Tech</em> · Emerald</div>
-      <span class="pipe-status">Under review</span>
-    </li>
-    <li class="pipe" id="pipe-04">
-      <div class="pipe-title">Ethnic fermented foods in the digital arena: nostalgia, disgust, community monitoring, and cultural proximity in YouTube discourse</div>
-      <div class="pipe-auth">Y. Dev, K. Sumit, P. Buragohain, M. K. Singh, S. Kumar</div>
-      <div class="pipe-venue"><em>Journal of Ethnic Foods</em> · BMC / Springer Nature</div>
-      <span class="pipe-status">Under review</span>
-    </li>
-    <li class="pipe" id="pipe-05">
-      <div class="pipe-title">Semantic evolution and citation dynamics in library user services research: a computational study (2015–2024)</div>
-      <div class="pipe-auth">K. Sumit, P. Buragohain, P. Tripathi, M. K. Singh, A. Lepcha</div>
-      <div class="pipe-venue"><em>The Serials Librarian</em> · Taylor &amp; Francis</div>
-      <span class="pipe-status">Revised · awaiting decision</span>
-    </li>
-    <li class="pipe" id="pipe-06">
-      <div class="pipe-title">What keywords miss: a comparative analysis of bibliometric mapping and topic modeling in library and information science</div>
-      <div class="pipe-auth">K. Sumit, P. Buragohain, M. K. Singh, A. Rai</div>
-      <div class="pipe-venue"><em>The Serials Librarian</em> · Taylor &amp; Francis</div>
-      <span class="pipe-status">With editor</span>
-    </li>
-  </ol>
-</section>
 
 <section id="projects" class="split">
   <h2>Projects &amp; code</h2>
-  <p>All six research projects, in full. Some are referenced from the network above; all are on <a href="https://github.com/aryansumit121-ctrl" target="_blank" rel="noopener">GitHub</a>.</p>
+  <p>Code and prototypes, all on <a href="https://github.com/aryansumit121-ctrl" target="_blank" rel="noopener">GitHub</a>.</p>
   <div class="proj-list">
     <div class="proj" id="proj-isrg">
-      <div class="proj-name">ISRG</div>
+      <div class="proj-name">Indigenous Semantic Retrieval Gap</div>
       <dl class="proj-dl">
         <div><dt>Research problem</dt><dd>Retrieval quality for multilingual, low-resource library collections</dd></div>
         <div><dt>Method</dt><dd>Semantic retrieval methodology development</dd></div>
@@ -918,7 +921,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
       <a class="proj-link" href="https://github.com/Library-sssm/ISRG" target="_blank" rel="noopener">View code</a>
     </div>
     <div class="proj" id="proj-rag">
-      <div class="proj-name">RAG_final</div>
+      <div class="proj-name">Library question answering</div>
       <dl class="proj-dl">
         <div><dt>Research problem</dt><dd>Document and library discovery beyond keyword matching</dd></div>
         <div><dt>Method</dt><dd>Retrieval-augmented generation pipeline</dd></div>
@@ -927,7 +930,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
       <a class="proj-link" href="https://github.com/Library-sssm/RAG_final" target="_blank" rel="noopener">View code</a>
     </div>
     <div class="proj" id="proj-workbench">
-      <div class="proj-name">semanticwork_workbench</div>
+      <div class="proj-name">Semantic search workbench</div>
       <dl class="proj-dl">
         <div><dt>Research problem</dt><dd>Comparing semantic search model behaviour</dd></div>
         <div><dt>Method</dt><dd>Experimentation workbench for embedding/model comparisons</dd></div>
@@ -936,7 +939,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
       <a class="proj-link" href="https://github.com/Library-sssm/semanticwork_workbench" target="_blank" rel="noopener">View code</a>
     </div>
     <div class="proj" id="proj-ontology">
-      <div class="proj-name">ontology</div>
+      <div class="proj-name">Cultural ontology</div>
       <dl class="proj-dl">
         <div><dt>Research problem</dt><dd>Representing knowledge structures for organization schemas</dd></div>
         <div><dt>Method</dt><dd>Ontology design</dd></div>
@@ -945,7 +948,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
       <a class="proj-link" href="https://github.com/Library-sssm/ontology" target="_blank" rel="noopener">View code</a>
     </div>
     <div class="proj" id="proj-lda">
-      <div class="proj-name">lda-topicmodeling</div>
+      <div class="proj-name">Topic modelling</div>
       <dl class="proj-dl">
         <div><dt>Research problem</dt><dd>Identifying latent themes in bibliometric corpora</dd></div>
         <div><dt>Method</dt><dd>Latent Dirichlet Allocation</dd></div>
@@ -954,7 +957,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
       <a class="proj-link" href="https://github.com/aryansumit121-ctrl/lda-topicmodeling" target="_blank" rel="noopener">View code</a>
     </div>
     <div class="proj" id="proj-sentiment">
-      <div class="proj-name">sentiment_analyser</div>
+      <div class="proj-name">Sentiment analysis</div>
       <dl class="proj-dl">
         <div><dt>Research problem</dt><dd>Measuring sentiment in scholarly and discourse text</dd></div>
         <div><dt>Method</dt><dd>Sentiment analysis pipeline</dd></div>
@@ -1087,10 +1090,8 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
              ['ks-2026-13','KS-13 — Semantic Workbench'],
              ['ks-2026-04','KS-04 — From keywords to connections'],
              ['ks-2026-11','KS-11 — Multilingual semantic OPAC module'],
-             ['ks-2026-09','KS-09 — From metadata to knowledge graphs'],
-             ['pipe-02','Beyond semantic similarity (in review)'],
-             ['pipe-03','When meaning is not in the metadata (in review)']],
-      code: [['proj-isrg','ISRG'], ['proj-rag','RAG_final'], ['proj-workbench','semanticwork_workbench']]
+             ['ks-2026-09','KS-09 — From metadata to knowledge graphs']],
+      code: [['proj-isrg','Indigenous Semantic Retrieval Gap'], ['proj-rag','Library question answering'], ['proj-workbench','Semantic search workbench']]
     },
     knowledge: {
       label: 'Knowledge organization',
@@ -1104,7 +1105,7 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
       desc: 'Representing and connecting knowledge across languages and resource levels — ontologies and knowledge graphs, with particular attention to Indigenous knowledge organization and multilingual access.',
       work: [['ks-2026-12','KS-12 — Bridging representation gaps'],
              ['ks-2026-04','KS-04 — From keywords to connections']],
-      code: [['proj-ontology','ontology']]
+      code: [['proj-ontology','Cultural ontology']]
     },
     scholarly: {
       label: 'Scholarly communication',
@@ -1122,11 +1123,8 @@ footer{border-top:1px solid var(--hair); padding:24px 0 40px;}
              ['ks-2026-05','KS-05 — Sustainable agriculture discourse'],
              ['ks-2026-06','KS-06 — Indian knowledge systems, agriculture'],
              ['ks-2026-10','KS-10 — Beyond publication growth (Ignite talk, ASIS&amp;T 2026)'],
-             ['ks-2026-07','KS-07 — Does open access matter for citations?'],
-             ['pipe-01','Conceptual centrality and citations (in review)'],
-             ['pipe-06','What keywords miss (in review)'],
-             ['pipe-05','Library user services research (in review)']],
-      code: [['proj-lda','lda-topicmodeling'], ['proj-sentiment','sentiment_analyser']]
+             ['ks-2026-07','KS-07 — Does open access matter for citations?']],
+      code: [['proj-lda','Topic modelling'], ['proj-sentiment','Sentiment analysis']]
     }
   };
   var OVERVIEW_NODES = [
